@@ -214,9 +214,17 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
    "CoT-PL: Chain-of-Thought Pseudo-Labeling for Open-Vocabulary Object Detection." ECCV (2026).
   [[paper](https://eccv.ecva.net/virtual/2026/poster/3265)] [[code](https://hchoi256.github.io/projects/mspl/)]
 
+- **ConCor-1:** Jieyu Zhang, Ziqi Gao, Luke Zettlemoyer, Ranjay Krishna.
+   "Vision-Language Grounding as Bidirectional Concept Correspondence." NeurIPS (2026).
+  [[paper](https://arxiv.org/abs/2608.07886)] [[code](https://uwgzq.github.io/papers/ConCor-1/)]
+
 - **ProCoRe:** Minhyuk Seo, Minjae Lee, Chaeeun Lee, Wei Lin, Muhammad Jehanzeb Mirza, Tinne Tuytelaars, Jonghyun Choi.
    "Visual Grounding First, Multimodal In-context Learning Follows." NeurIPS (2026).
   [[paper](https://arxiv.org/abs/2610.30592)] [[code]( )]
+
+- **RSP:** Cagri Gungor, Qingshuang Chen, Hongda Mao, Chi Zhang, Yelin Kim.
+   "Reasoning-based Spatial Prior (RSP): Learning Spatial Priors from Multimodal LLMs for Object Detection." NeurIPS (2026).
+  [[paper](https://openreview.net/forum?id=Fv4YeGg2aV)] [[code]( )]
 
 - **FLDet:** Qiuyu Liang, Yongqiang Zhang.
    "Foreground-Generalized RPN and Language-Guided Visual Augmentation for Open-Vocabulary Object Detection." ACM MM (2026).
@@ -281,10 +289,6 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
 - **VLM4RS:** Yue Zhou, Shujun Zhao, Xue Yang, Ruigang Li, Tianwen Zhang, Mengcheng Lan, Chaofeng Chen, Lingfei Ma, Hongjie He, Jonathan Li.
    "Data-Driven Vision-Language Models for Remote Sensing: A Survey." GRSM (2026).
   [[paper](https://arxiv.org/abs/2610.31304)] [[code](https://github.com/VisionXLab/Awesome-RS-VL-Data)]
-
-- **ConCor-1:** Jieyu Zhang, Ziqi Gao, Luke Zettlemoyer, Ranjay Krishna.
-   "Vision-Language Grounding as Bidirectional Concept Correspondence." arXiv (2026).
-  [[paper](https://arxiv.org/abs/2608.07886)] [[code](https://uwgzq.github.io/papers/ConCor-1/)]
 
 - **GroundAnything:** Qize Yu, Lianrui Fan, Bowen Ping, Xini Ding, Zetian Song, Junbo Niu, Kaixuan Wang, Tianxing Chen, Yue Chen, Minghua He, Yuran Wang, Jie Huang, Haojun Zhang, Min Chen, Hao Li, Wenxuan Song, Ruihai Wu, Xianming Liu, Shilong Liu, Shuchang Zhou, Ping Luo, Shiyu Huang.
    "GroundAnything: Reconciling Parallel Decoding with Precise Visual Grounding at Flash Speed." arXiv (2026).
@@ -540,10 +544,14 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
    "SM3Det: A Unified Model for Multi-Modal Remote Sensing Object Detection." AAAI (2026).
   [[paper](https://arxiv.org/abs/2412.20665)] [[code](https://github.com/zcablii/SM3Det)]
    
+- **MLLM-RGB-IR:** Yifeng Yang, Yutong Li, Jubo Feng, Qinying Gu, Cewu Lu, Guang-Zhong Yang, Xinbing Wang, Nanyang Ye.
+   "MLLM Makes Strong Backbone for Multi-Modal Object Detection." NeurIPS (2026).
+  [[paper](https://openreview.net/forum?id=v1agOOP2QN)] [[code](https://github.com/zxk1212/rgb_ir)]
+
 - **DroneDINO:** Dongdong Li, Rui Chen, Yan Fan, Yan Liu, Yangliu Kuai, Pengfei Zhu.
    "DroneDINO: Towards Heterogeneous Routed Mixture of Experts for Drone-based Unified Object Detection." ICML (2026).
   [[paper](https://openreview.net/forum?id=vPGmYeL1rG)] [[code]( )]
-  
+
 - **Tri-modal detection:** Craig Iaboni, Pramod Abichandani.
    "Tri-Modal Fusion Transformers for UAV-based Object Detection." CVPR (2026).
   [[paper](https://arxiv.org/abs/2604.16630)] [[code](https://github.com/radlab-sketch/trimodal-uav-det)]
@@ -735,6 +743,10 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
  - **GLIM:** Yucheng Zhang, Lin Chai, Jiahao Lai.
    "GLIM: Efficient Intra-modal Global-Local Feature Extraction and Inter-modal Interaction based on Mamba for Multispectral Object Detection." ASOC (2026).
   [[paper](https://www.sciencedirect.com/science/article/pii/S1568494626017540)] [[code]( )]
+
+ - **RRG-MoE:** Hongtao Wu, Weiqi Wang, Zipeng Feng, Qiuzhan Zhou, Jikang Hu, Pingping Liu.
+   "Region Reliability-Guided Mixture-of-Experts Network for Multispectral Object Detection." ESWA (2026).
+  [[paper](https://www.sciencedirect.com/science/article/pii/S0957417426041370)]  
 
  - **IFCAF:** Zinan Liu, Chunyu Zhu, Yachao Li, Pei Ye.
    "A novel implicit cross-attention framework for RGB-T object detection." ESWA (2026).
@@ -1194,6 +1206,10 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
 - **SBNF:** Shaobing Gao; Minjie Tan; Shun Lv; Yiguang Liu; Yongjie Li.
    "Infrared and Visible Image Fusion Using Bimodal Neuron and Dynamic Receptive Field Mechanisms." TIP (2026).
   [[paper](https://ieeexplore.ieee.org/document/11511400)] [[code](https://github.com/rwerwer2024/SBNF)]
+
+- **SD-MoMFE:** Yinghui Xing; Zhilong Niu; Shuo Yang; Shizhou Zhang; Yanning Zhang.
+   "Less Is More: Infrared and Visible Images Fusion via Semantic-Guided Mixture of Multi-Feature Experts." TIP (2026).
+  [[paper](https://ieeexplore.ieee.org/document/11456845)] [[code](https://github.com/ZhilongNiu/SD-MoMFE)]
 
 - **DDIF:** Kexin Huang; Zhiyuan Zhang; Chaohua Shi; Lan Luo; Junpeng Shi; Yongxiang Liu.
    "Detection Drives an End-to-End Fusion of Infrared and Visible Images Based on Diffusion Models." TIP (2026).
