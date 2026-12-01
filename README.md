@@ -306,10 +306,14 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
    "EPIC-Bench: A Perception-Centric Benchmark for Fine-Grained Embodied Visual Grounding in Vision-Language Models." arXiv (2026).
   [[paper](https://arxiv.org/abs/2605.17070)] [[code](https://epic-bench.github.io/EPIC-Bench/)]
 
+- **TAR:** Sheng Cheng, Wenhao Wu, Bolin Lai, Xiaofeng Gao, Davide Modolo.
+   "Task-Aware Reasoning for Unified Multi-Task Visual Grounding." arXiv (2026).
+  [[paper](https://arxiv.org/abs/2611.36409)] [[code]( )]
+
 - **DeCo:** Xiaoqiang Lu, Licheng Jiao, Long Sun, Yuting Yang, Xu Liu, Lingling Li, Wenping Ma, Fang Liu.
    "DeCo: Efficient Decouple-to-Couple Learning for Multi-Task Visual Grounding." arXiv (2026).
   [[paper](https://arxiv.org/abs/2609.24409)] [[code](https://github.com/xiaoqiang-lu/DeCo)]
-  
+
 - **Hi-Token:** Xiuyuan Zhu, Ke Lu, Kun Dong, Siwen Jiao, Hao Wu, Zijin Du, Shun Mao, Dongming Zhang, Jian Xue.
    "Hi-Token: Hierarchical Coordinate Tokenization for Generative Visual Grounding." arXiv (2026).
   [[paper](https://arxiv.org/abs/2608.03471)] [[code](https://xyzzzh.github.io/Hi-Token/)]
@@ -768,6 +772,10 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
    "FoCal: Frequency-Oriented Cross-Modal Interaction and Spectral Calibration for Aerial Visible-Infrared Object Detection." arXiv (2026).
   [[paper](https://arxiv.org/abs/2609.29125)] [[code](https://github.com/universeliang/FoCal)]
 
+- **MQCODet:** Hui Li, Jianbo Ma, Hui Luo, Guanglin Qi, Zhixing Wang, Haorui Zuo, Jianlin Zhang.
+   "MQCODet: Modality Quality-Guided Collaborative Optimization for UAV-Based RGB-T Tiny Pedestrian Detection." arXiv (2026).
+  [[paper](https://arxiv.org/abs/2611.28850)] [[code]( )]
+
 - **FlexibleFusion:** Yue Zhao, Hua Yu, Yukun Zhao, Yuzhi Zhang, Maoguo Gong, Xin Mei, Zhuping Hu, Yanchi Li, A. K. Qin.
    "Residual Optimal Transport-Based Experts Collaboration Towards Modality-Aware Infrared-Visible Object Detection." arXiv (2026).
   [[paper](https://arxiv.org/abs/2609.03516)] [[code]( )]
@@ -779,6 +787,10 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
 - **A2DINOv3:** Jiekang Feng, Zhihe Fan, Yunqi Zhu, Xinjie Yao, Yueying Zhang, Yike Gao, Ranxin Li, Guanzuo Chen.
    "A2DINOv3: Rethinking Multi-Modal Object Detection via Socialized Collaboration." arXiv (2026).
   [[paper](https://arxiv.org/abs/2608.21099)] [[code]( )]
+
+- **HyperUAV:** Ben Liang, Meng Han, Yuan Liu, Junqi Bai, Hongguang Wei, Xiubao Sui, Qian Chen.
+   "HyperUAV: Local Hypergraph Correspondence for Weakly Aligned RGBT Object Detection in UAV Imagery." arXiv (2026).
+  [[paper](https://arxiv.org/abs/2611.40232)] [[code](https://github.com/bloomingvision/HyperUAV)]
 
 - **EGM-Det:** Cunzheng Fan, Dawei Yan, Guanlin Wang, Xingshuo Yang, Yupeng Jia, Jing Yang, Haokui Zhang.
    "EGM-Det: Entropy-Guided Multimodal Adaptive Fusion for UAV RGB-IR Object Detection." arXiv (2026).
@@ -1043,12 +1055,16 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
    "OV-EvDet: Event-Based Open-Vocabulary Object Detectio." IJCV (2026).
   [[paper](https://link.springer.com/article/10.1007/s11263-026-03014-8)] [[code](https://github.com/lisiqi19971013/OV-EvDet)]
 
+- **SNN-STEM:** Yuxuan Hou, Wentao Tong, Di Yu, Linshan Jiang, Xin Du.
+   "SNN-STEM: Towards High-Performance Aerial Object Detection with Frequency-Enhanced Spiking Neural Networks." arXiv (2026).
+  [[paper](https://arxiv.org/abs/2611.41219)] [[code]( )]
+
 - **Hyper-FEOD:** Wei Bao, Yuehan Wang, Tianhang Zhou, Siqi Li.
    "Hyper-FEOD: Sparse Hypergraph-Enhanced Frame-Event Object Detection with Fine-Grained MoE." arXiv (2026).
   [[paper](https://arxiv.org/abs/2604.11140)] [[code]( )]
 
 - **AERODet:** Ziheng Wang, Chaolang Li, Yutong Yang, Xiaohan Xu, Chongxiang Yang, Hengxuan Zhong, Zhen Liang, Pengwen Dai.
-   "Beyond Symmetric Fusion: Exploiting Task-Dependent Modality Strengths for RGB-Event Small Object Detection." arXiv (2026).
+   "Let Each Modality Play to Its Strengths in RGB-Event Moving Object Detection." arXiv (2026).
   [[paper](https://arxiv.org/abs/2608.01302)] [[code]( )]
 
 - **PointEvent:** Zongze Wu, Baofeng Jia, Weiqi Yan, Jingyuan Zhang, Yu Zang, Xiaoyu Chen, Jing Han.
@@ -1263,6 +1279,10 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
    "DepthNet: Geometry-guided infrared and visible image fusion network via depth priors." PR (2026).
   [[paper](https://www.sciencedirect.com/science/article/pii/S0031320326017206)] [[code](https://github.com/songliangjie/DepthNet)]
 
+- **HOGFusion:** Zhidong Zhu, Bangshu Xiong, Shuzhen Yu, Jinhao Zhu, Wei Li, Jiujiu Chen, Qiaofeng Ou.
+   "HOGFusion: Structure Reliability Guided Infrared-Visible Image Fusion under All-in-One Degradations." INFFUS (2026).
+  [[paper](https://www.sciencedirect.com/science/article/pii/S156625352600905X)] [[code](https://github.com/Archaic-Atom/HOGFusion)]
+
 - **VCHANet:** Shuting Duan, Yuchen Yan, Zhongxin Feng, Zhongyuan Wang, Jinsheng Xiao.
    "VCHANet: Variational Cross-modal Hypergraph Attention Network for Infrared-Visible Image Fusion." INFFUS (2026).
   [[paper](https://www.sciencedirect.com/science/article/pii/S1566253526007049)] [[code]( )]
@@ -1286,6 +1306,10 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
 - **ProtoFusion:** Pengwei Liang, Junjun Jiang, Junhui Hou.
    "ProtoFusion: Protocol-Guided Prompt Refinement for Generative Infrared and Visible Image Fusion." arXiv (2026).
   [[paper](https://arxiv.org/abs/2611.02877)] [[code](https://erfect2020.github.io/ProtoFusion/)]
+
+- **Beyond3D:** Shengjie Hu, Xiaogang Zhang, Hua Chen, Zhengzhao Pan, Xiaoyu Zhu, Jiuye Shi.
+   "From Pair to Scene: Free-View Infrared-Visible Fusion from Misaligned RGB-IR Observations." arXiv (2026).
+  [[paper](https://arxiv.org/abs/2611.39262)] [[code](https://github.com/PopC4N/FreeIVF-3D)]
 
 - **CRT-HMAR:** Zengyi Yang, Shuai Yuan, Zhong-Cheng Wu, Juan Cheng, Huafeng Li, Yu Liu.
    "CRT-HMAR: Causal Requirement Tracing-Guided Hierarchical Multi-Agent Regulation for Open-Task-Aware Infrared-Visible Image Fusion." arXiv (2026).
