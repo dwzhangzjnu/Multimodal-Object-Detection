@@ -202,6 +202,14 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
    "RGBT-GroundBench: Visual Grounding Beyond RGB in Complex Real-World Scenarios." ECCV (2026).
   [[paper](https://arxiv.org/abs/2512.24561)] [[code](https://github.com/crazyxiaoxi/RGBT-GroundBench)]
 
+- **OP-HRG:** Kazi Sajeed Mehrab, Hani Alomari, Najibul Haque Sarker, Chia-Wei Tang, Zaber Ibn Abdul Hakim, Anuj Karpatne, Chris Thomas .
+   "Reasoning-Guided Part-Level Visual Grounding via Reinforcement Learning." ECCV (2026).
+  [[paper](https://link.springer.com/chapter/10.1007/978-3-032-37383-0_34)] [[code](https://github.com/sajeedmehrab/op-hrg)]
+
+- **EGM:** Guanqi Zhan, Changye Li, Zhijian Liu, Yao Lu, Yi Wu, Song Han, Ligeng Zhu.
+   "EGM: Efficient Visual Grounding Language Models." ECCV (2026).
+  [[paper](https://link.springer.com/chapter/10.1007/978-3-032-37044-0_17)] [[code]( )]
+
 - **DroneFINE:** Ke Wu, Yanan Zhang, Yingjie Gao, Wenhao Li, Chenyu Zhou, XinZhu Ma, Jiaxin Chen, Di Huang.
    "DroneFINE: Domain-Aware Parameter-Efficient Fine-Tuning of Vision-Language Detectors for Drone Images." ECCV (2026).
   [[paper](https://arxiv.org/abs/2607.00338)] [[code]( )]
@@ -225,6 +233,18 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
 - **RSP:** Cagri Gungor, Qingshuang Chen, Hongda Mao, Chi Zhang, Yelin Kim.
    "Reasoning-based Spatial Prior (RSP): Learning Spatial Priors from Multimodal LLMs for Object Detection." NeurIPS (2026).
   [[paper](https://openreview.net/forum?id=Fv4YeGg2aV)] [[code]( )]
+
+- **VGR:** Jiacong Wang, Zijian Kang, Haochen Wang, Xiao Liang, Ya Wang, Jiawen Li, Bohong Wu, Jiao Ran, Haiyong Jiang, Chao Feng, Jun Xiao.
+   "VGR: Visual Grounded Reasoning." ICLR (2026).
+  [[paper](https://proceedings.iclr.cc/paper_files/paper/2026/hash/90aeee6dfe75ab6b5d6958bce40d3e16-Abstract-Conference.html)] [[code](https://huggingface.co/BytedanceDouyinContent/VGR)]
+
+- **GroundingAgent:** Liqin Luo, Guangyao Chen, Xiawu Zheng, Yongxing Dai, Yixiong Zou, Yonghong Tian.
+   "Connecting the Dots: Training-Free Visual Grounding via Agentic Reasoning." AAAI(2026).
+  [[paper](https://ojs.aaai.org/index.php/AAAI/article/view/37709)] [[code]( )]
+
+- **RSVG-ZeroOV:** Ke Li, Di Wang, Ting Wang, Fuyu Dong, Yiming Zhang, Luyao Zhang, Xiangyu Wang, Shaofeng Li, Quan Wang.
+   "RSVG-ZeroOV: Exploring a Training-Free Framework for Zero-Shot Open-Vocabulary Visual Grounding in Remote Sensing Images." AAAI(2026).
+  [[paper](https://ojs.aaai.org/index.php/AAAI/article/view/37555)] [[code]( )]
 
 - **FLDet:** Qiuyu Liang, Yongqiang Zhang.
    "Foreground-Generalized RPN and Language-Guided Visual Augmentation for Open-Vocabulary Object Detection." ACM MM (2026).
@@ -278,6 +298,14 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
    "TGCADNet: Text-Guided Context-Aware Detection via CLIP for Small Objects in UAV Scenes." TCSVT (2026).
   [[paper](https://ieeexplore.ieee.org/document/11381905)] [[code]( )]
 
+- **DeepGrounder:** Jiafan Zhang; Keyan Chen; Chenyang Liu; Baihong Lin; Zhengxia Zou; Zhenwei Shi.
+   "DeepGrounder: Generalized Reasoning for MLLM-Based Remote Sensing Visual Grounding." TGRS (2026).
+  [[paper](https://ieeexplore.ieee.org/document/11538158)] [[code](https://github.com/ULTA-Web/DeepGrounder)]
+
+- **CPVG:** Yuhan Wang; Lingling Li; Xu Liu; Licheng Jiao; Xiaoqiang Lu; Fang Liu.
+   "Causal Prior-Driven Visual Grounding for Remote Sensing." TGRS (2026).
+  [[paper](https://ieeexplore.ieee.org/document/11560954)] [[code]( )]
+
 - **DPNet:** Yanqing Yao; Xiang Yuan; Gong Cheng.
    "Dual-Path Learning Towards Open-Vocabulary Object Detection in Remote Sensing Images." TGRS (2026).
   [[paper](https://ieeexplore.ieee.org/document/11690642)] [[code](https://github.com/yanqingyao1994/DPNet)]
@@ -297,6 +325,14 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
 - **RGBX-R1:** Jiahe Wu, Bing Cao, Qilong Wang, Qinghua Hu, Dongdong Li, Pengfei Zhu.
    "RGBX-R1: Visual Modality Chain-of-Thought Guided Reinforcement Learning for Multimodal Grounding." arXiv (2026).
   [[paper](https://arxiv.org/abs/2602.00504)] [[code]( )]
+
+- **RSGround-R1:** Shiqi Huang, Shuting He, Bihan Wen.
+   "RSGround-R1: Rethinking Remote Sensing Visual Grounding through Spatial Reasoning." arXiv (2026).
+  [[paper](https://arxiv.org/abs/2601.21634)] [[code]( )]
+
+- **LazyMCoT:** Yifan Wang, Peiming Li, Shiyu Li, Zhiyuan Hu, Xiaochen Yang, Wenming Yang, Yang Tang, Zheng Wei.
+   "Focus When Necessary: Adaptive Routing and Collaborative Grounding for Training-Free Visual Grounding." arXiv (2026).
+  [[paper](https://arxiv.org/abs/2606.16158)] [[code](https://github.com/TencentBAC/LazyMCoT)]
 
 - **RelMLLM:** Tianyi Zhao, Qihao Xu, Jiawen Xi, Duanni Meng, Bo Zhao, Maoxun Yuan, Xingxing Wei, Bo Li.
    "Beyond Paired Inputs: Learning to Leverage RGB-T Cross-Modal Relations in Multimodal Large Language Models." arXiv (2026).
@@ -381,9 +417,17 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
    "Dynamic-DINO: Fine-Grained Mixture of Experts Tuning for Real-time Open-Vocabulary Object Detection." ICCV (2025).
   [[paper](https://arxiv.org/abs/2507.17436)] [[code](https://github.com/wengminghe/Dynamic-DINO)]
 
+- **TCRT.:** Wenbo Chen; Zhen Xu; Ruotao Xu; Si Wu; Hau-San Wong.
+   "Task-aware Cross-modal Feature Refinement Transformer with Large Language Models for Visual Grounding." CVPR (2025).
+  [[paper](https://ieeexplore.ieee.org/document/11092346)] [[code]( )]
+
 - **CADet:** Qiuyu Liang, Yongqiang Zhang.
    "SAM based Region-Word Clustering and Inference Score Adjusting for Open-Vocabulary Object Detection." ACM MM (2025).
   [[paper](https://dl.acm.org/doi/10.1145/3746027.3754501)] [[code](https://github.com/llqy123/CADet)]
+
+- **UniVG-R1:** Sule Bai, Mingxing Li, Yong Liu, Jing Tang, Haoji Zhang, Lei Sun, Xiangxiang Chu, Yansong Tang.
+   "UniVG-R1: Reasoning Guided Universal Visual Grounding with Reinforcement Learning." arXiv (2026).
+  [[paper](https://arxiv.org/abs/2505.14231)] [[code](https://amap-ml.github.io/UniVG-R1-page/)]
 
 - **VRT:** Haobo Yuan, Yueyi Sun, Yanwei Li, Tao Zhang, Xueqing Deng, Henghui Ding, Lu Qi, Anran Wang, Xiangtai Li, Ming-Hsuan Yang.
    "Visual Reasoning Tracer: Object-Level Grounded Reasoning Benchmark." arXiv (2025).
@@ -411,7 +455,11 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
 - **LLaVA-1.5:** Haotian Liu, Chunyuan Li, Yuheng Li, Yong Jae Lee.
    "Improved Baselines with Visual Instruction Tuning." CVPR (2024).
   [[paper](https://arxiv.org/abs/2310.03744)] [[code](https://github.com/haotian-liu/LLaVA)]
-  
+
+- **SimVG:** Ming Dai, Lingfeng Yang, Yihao Xu, Zhenhua Feng, Wankou Yang.
+   "SimVG: A Simple Framework for Visual Grounding with Decoupled Multi-modal Fusion." NeurIPS (2024).
+  [[paper](https://proceedings.neurips.cc/paper_files/paper/2024/hash/dc6319dde4fb182b22fb902da9418566-Abstract-Conference.html)] [[code](https://github.com/Dmmm1997/SimVG)]
+
 - **LLaVA:** Haotian Liu, Chunyuan Li, Qingyang Wu, Yong Jae Lee.
    "Visual Instruction Tuning." NeurIPS (2023).
   [[paper](https://arxiv.org/abs/2304.08485)] [[project](https://llava-vl.github.io/)] [[code](https://github.com/haotian-liu/LLaVA)]
@@ -419,6 +467,10 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
 - **OV-DINO:** Hao Wang, Pengzhen Ren, Zequn Jie, Xiao Dong, Chengjian Feng, Yinlong Qian, Lin Ma, Dongmei Jiang, Yaowei Wang, Xiangyuan Lan, Xiaodan Liang.
    "OV-DINO: Unified Open-Vocabulary Detection with Language-Aware Selective Fusion." arXiv (2024).
   [[paper](https://arxiv.org/abs/2407.07844)] [[code](https://github.com/wanghao9610/OV-DINO)]
+
+- **JointNLT:** Li Zhou; Zikun Zhou; Kaige Mao; Zhenyu He.
+   "Joint Visual Grounding and Tracking with Natural Language Specification." CVPR (2023).
+  [[paper](https://ieeexplore.ieee.org/document/10205347)] [[code](https://github.com/lizhou-cs/JointNLT)]
 
 - **OV-VG:** Chunlei Wang, Wenquan Feng, Xiangtai Li, Guangliang Cheng, Shuchang Lyu, Binghao Liu, Lijiang Chen, Qi Zhao.
    "OV-VG: A Benchmark for Open-Vocabulary Visual Grounding." arXiv (2023).
