@@ -505,6 +505,18 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
 
 ### 2027
 
+- **CSC:** Siqi Jiang, Xianhui Liu, Lingyun Hu.
+   "Beyond Missing Information: Contamination Control and Cross-State Calibration for Missing-Modality RGB-IR Object Detection." AAAI (2027).
+  [[paper](https://arxiv.org/abs/2612.01770)] [[code]( )]
+
+- **JFRDet:** Qi Ming, Yuyang Wang, Mingjing Zhao, Yifan Xiao, Zhixin Guo, Zhiqiang Zhou, Peng Sun, Juan Fang, Fuqiang Yang, Xudong Zhao.
+   "Bridging Severe Cross-Modal Misalignment: End-to-End Visible-Infrared Object Detection via Explicit Feature-Domain Affine Registration." AAAI (2027).
+  [[paper](https://arxiv.org/abs/2608.10680)] [[code]( )]
+
+- **CamoShift:** Yueqi Zhu, Qi Ming, Guo Cheng, Yongkang Zhang, Feiran Liu, Juan Fang, Jiahuan Zhou, Jiangmeng Li, Yuhan Zhang.
+   "Stealthy in Semantics, Antagonistic in Space: Attacking Visible-Infrared Object Detectors via Object-Level Misalignment." AAAI (2027).
+  [[paper](https://arxiv.org/abs/2609.18133)] [[code]( )]
+
 - **FDMF:** Hongyu Sun, Mingxing Jia, Yilong Dou, Jiaxu Zhao, Dapeng Niu.
    "Frequency-Decoupled Multimodal Fusion with scale-aware interaction for visibleâ€“infrared object detection." PR (2027).
   [[paper](https://www.sciencedirect.com/science/article/pii/S0031320326022363)] [[code]( )]
@@ -803,10 +815,6 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
 - **JFRDet:** Qi Ming, Yuyang Wang, Mingjing Zhao, Yifan Xiao, Zhixin Guo, Zhiqiang Zhou, Peng Sun, Juan Fang, Fuqiang Yang, Xudong Zhao.
    "Bridging Severe Cross-Modal Misalignment: End-to-End Visible-Infrared Object Detection via Explicit Feature-Domain Affine Registration." arXiv (2026).
   [[paper](https://arxiv.org/abs/2608.10680)] [[code]( )]
-
-- **CamoShift:** Yueqi Zhu, Qi Ming, Guo Cheng, Yongkang Zhang, Feiran Liu, Juan Fang, Jiahuan Zhou, Jiangmeng Li, Yuhan Zhang.
-   "Stealthy in Semantics, Antagonistic in Space: Attacking Visible-Infrared Object Detectors via Object-Level Misalignment." arXiv (2026).
-  [[paper](https://arxiv.org/abs/2609.18133)] [[code]( )]
 
 - **LER-YOLO:** Liming Hou, Yueping Peng, Hexiang Hao, Ji Wang, Xuekai Zhang, Wei Tang, Zecong Ye, Xin Ying, Yubo He.
    "LER-YOLO: Reliability-Aware Expert Routing for Misaligned RGB-Infrared UAV Detection." arXiv (2026).
@@ -1306,6 +1314,10 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
 - **ProtoFusion:** Pengwei Liang, Junjun Jiang, Junhui Hou.
    "ProtoFusion: Protocol-Guided Prompt Refinement for Generative Infrared and Visible Image Fusion." arXiv (2026).
   [[paper](https://arxiv.org/abs/2611.02877)] [[code](https://erfect2020.github.io/ProtoFusion/)]
+
+- **TrajLite-Fuse:** Chusheng Fang, Xilai Li, Hang Liu, Haishu Tan, Huafeng Li, Xiaosong Li.
+   "Keeping Targets on Track: Evidence-Grounded Lightweight Infrared-Visible Video Fusion." arXiv (2026).
+  [[paper](https://arxiv.org/abs/2612.01933)] [[code](https://github.com/fcsss/TrajLite-Fuse)]
 
 - **Beyond3D:** Shengjie Hu, Xiaogang Zhang, Hua Chen, Zhengzhao Pan, Xiaoyu Zhu, Jiuye Shi.
    "From Pair to Scene: Free-View Infrared-Visible Fusion from Misaligned RGB-IR Observations." arXiv (2026).
