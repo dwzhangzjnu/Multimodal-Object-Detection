@@ -238,9 +238,17 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
    "VGR: Visual Grounded Reasoning." ICLR (2026).
   [[paper](https://proceedings.iclr.cc/paper_files/paper/2026/hash/90aeee6dfe75ab6b5d6958bce40d3e16-Abstract-Conference.html)] [[code](https://huggingface.co/BytedanceDouyinContent/VGR)]
 
+- **PostAlign:** Yixuan Wu, Yang Zhang, Jian Wu, Philip Torr, Jindong Gu.
+   "PostAlign: Multimodal Grounding as a Corrective Lens for MLLMs." ICLR (2026).
+  [[paper](https://proceedings.iclr.cc/paper_files/paper/2026/hash/7f52f6b8f107931127eefe15429ee278-Abstract-Conference.html)]  
+
 - **GroundingAgent:** Liqin Luo, Guangyao Chen, Xiawu Zheng, Yongxing Dai, Yixiong Zou, Yonghong Tian.
    "Connecting the Dots: Training-Free Visual Grounding via Agentic Reasoning." AAAI(2026).
   [[paper](https://ojs.aaai.org/index.php/AAAI/article/view/37709)] [[code]( )]
+
+- **CuRPO:** Qingyang Yan, Guangyao Chen, Yixiong Zou.
+   "Start Small, Think Big: Curriculum-based Relative Policy Optimization for Visual Grounding." AAAI(2026).
+  [[paper](https://ojs.aaai.org/index.php/AAAI/article/view/38138)] [[code]( )]
 
 - **RSVG-ZeroOV:** Ke Li, Di Wang, Ting Wang, Fuyu Dong, Yiming Zhang, Luyao Zhang, Xiangyu Wang, Shaofeng Li, Quan Wang.
    "RSVG-ZeroOV: Exploring a Training-Free Framework for Zero-Shot Open-Vocabulary Visual Grounding in Remote Sensing Images." AAAI(2026).
@@ -261,6 +269,10 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
 - **MoDA:** Wayner Barrios, AndrÃ©s Villa, Juan LeÃ³n AlcÃ¡zar, SouYoung Jin, Bernard Ghanem.
    "MoDA: Modulation Adapter for Fine-Grained Visual Grounding in Instructional MLLMs." ICML (2026).
   [[paper](https://arxiv.org/abs/2506.01850)] [[code](https://github.com/waybarrios/MoDA)]
+
+- **PlaM:** Zijing Wang, YongKang Liu, Mingyang Wang, Ercong Nie, Deyuan Chen, Zhengjie Zhao, Shi Feng, Daling Wang, Xiaocui Yang, Yifei Zhang, Hinrich Schuetze.
+   "PlaM: Training-Free Plateau-Guided Model Merging for Better Visual Grounding in MLLMs." ACL Findings (2026).
+  [[paper](https://aclanthology.org/2026.findings-acl.1056/)] [[code](https://github.com/wzj1718/PlaM)]
 
 - **TaSe:** Sojung An, Kwanyong Park, Yong Jae Lee, Donghyun Kim.
    "Talk in Pieces, See in Whole: Disentangled and Hierarchical Representation Learning in Language-based Object Detection." EMNLP (2026).
@@ -317,6 +329,14 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
 - **VLM4RS:** Yue Zhou, Shujun Zhao, Xue Yang, Ruigang Li, Tianwen Zhang, Mengcheng Lan, Chaofeng Chen, Lingfei Ma, Hongjie He, Jonathan Li.
    "Data-Driven Vision-Language Models for Remote Sensing: A Survey." GRSM (2026).
   [[paper](https://arxiv.org/abs/2610.31304)] [[code](https://github.com/VisionXLab/Awesome-RS-VL-Data)]
+
+- **DVGBench:** Yue Zhou, Jue Chen, Zilun Zhang, Penghui Huang, Ran Ding, Zhentao Zou, PengFei Gao, Yuchen Wei, Ke Li, Xue Yang, Xue Jiang, Hongxin Yang, Jonathan Li.
+   "DVGBench: Implicit-to-Explicit Visual Grounding Benchmark in UAV Imagery with Large Vision-Language Models." ISPRS (2026).
+  [[paper](https://arxiv.org/abs/2601.00998)] [[code](https://github.com/VisionXLab/DVGBench)]
+
+- **DVGBench:** Jue Chen, Penghui Huang, Ran Ding, Zhentao Zou, Xue Yang, Xue Jiang, Yue Zhou, Hongxin Yang, Jonathan Li.
+   "Beyond Vision: How Language affects Visual Grounding in UAV Imagery." ISPRS (2026).
+  [[paper](https://isprs-archives.copernicus.org/articles/XLIX-B2-2026/651/2026/isprs-archives-XLIX-B2-2026-651-2026.html)] 
 
 - **GroundAnything:** Qize Yu, Lianrui Fan, Bowen Ping, Xini Ding, Zetian Song, Junbo Niu, Kaixuan Wang, Tianxing Chen, Yue Chen, Minghua He, Yuran Wang, Jie Huang, Haojun Zhang, Min Chen, Hao Li, Wenxuan Song, Ruihai Wu, Xianming Liu, Shilong Liu, Shuchang Zhou, Ping Luo, Shiyu Huang.
    "GroundAnything: Reconciling Parallel Decoding with Precise Visual Grounding at Flash Speed." arXiv (2026).
@@ -426,7 +446,7 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
   [[paper](https://dl.acm.org/doi/10.1145/3746027.3754501)] [[code](https://github.com/llqy123/CADet)]
 
 - **UniVG-R1:** Sule Bai, Mingxing Li, Yong Liu, Jing Tang, Haoji Zhang, Lei Sun, Xiangxiang Chu, Yansong Tang.
-   "UniVG-R1: Reasoning Guided Universal Visual Grounding with Reinforcement Learning." arXiv (2026).
+   "UniVG-R1: Reasoning Guided Universal Visual Grounding with Reinforcement Learning." arXiv (2025).
   [[paper](https://arxiv.org/abs/2505.14231)] [[code](https://amap-ml.github.io/UniVG-R1-page/)]
 
 - **VRT:** Haobo Yuan, Yueyi Sun, Yanwei Li, Tao Zhang, Xueqing Deng, Henghui Ding, Lu Qi, Anran Wang, Xiangtai Li, Ming-Hsuan Yang.
@@ -440,7 +460,11 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
 - **PAML:** Jiangnan Xie, Xiaolong Zheng, Liang Zheng.
    "Prototype-Aware Multimodal Alignment for Open-Vocabulary Visual Grounding." arXiv (2025).
   [[paper](https://arxiv.org/abs/2509.06291)] [[code](https://github.com/plankXie/PAML)]
-  
+
+- **CoRGI:** Shixin Yi, Lin Shang.
+   "CoRGI: Verified Chain-of-Thought Reasoning with Post-hoc Visual Grounding." arXiv (2025).
+  [[paper](https://arxiv.org/abs/2508.00378v2)] [[code]( )]
+
   
 ### 2024 and Before
 
@@ -456,6 +480,14 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
    "Improved Baselines with Visual Instruction Tuning." CVPR (2024).
   [[paper](https://arxiv.org/abs/2310.03744)] [[code](https://github.com/haotian-liu/LLaVA)]
 
+- **MagNet:** Yong Xien Chng; Henry Zheng; Yizeng Han; Xuchong Qiu; Gao Huang.
+   "Mask Grounding for Referring Image Segmentation." CVPR (2024).
+  [[paper](https://ieeexplore.ieee.org/document/10657928)] [[code]( )]
+
+- **Kosmos-2:** Zhiliang Peng, Wenhui Wang, Li Dong, Yaru Hao, Shaohan Huang, Shuming Ma, Qixiang Ye, Furu Wei.
+   "Grounding Multimodal Large Language Models to the World." ICLR (2024).
+  [[paper](https://proceedings.iclr.cc/paper_files/paper/2024/hash/e112a4671e8779aa9f640a0e3f81bd26-Abstract-Conference.html)] [[code](https://aka.ms/kosmos-2)]
+
 - **SimVG:** Ming Dai, Lingfeng Yang, Yihao Xu, Zhenhua Feng, Wankou Yang.
    "SimVG: A Simple Framework for Visual Grounding with Decoupled Multi-modal Fusion." NeurIPS (2024).
   [[paper](https://proceedings.neurips.cc/paper_files/paper/2024/hash/dc6319dde4fb182b22fb902da9418566-Abstract-Conference.html)] [[code](https://github.com/Dmmm1997/SimVG)]
@@ -463,7 +495,7 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
 - **LLaVA:** Haotian Liu, Chunyuan Li, Qingyang Wu, Yong Jae Lee.
    "Visual Instruction Tuning." NeurIPS (2023).
   [[paper](https://arxiv.org/abs/2304.08485)] [[project](https://llava-vl.github.io/)] [[code](https://github.com/haotian-liu/LLaVA)]
-  
+
 - **OV-DINO:** Hao Wang, Pengzhen Ren, Zequn Jie, Xiao Dong, Chengjian Feng, Yinlong Qian, Lin Ma, Dongmei Jiang, Yaowei Wang, Xiangyuan Lan, Xiaodan Liang.
    "OV-DINO: Unified Open-Vocabulary Detection with Language-Aware Selective Fusion." arXiv (2024).
   [[paper](https://arxiv.org/abs/2407.07844)] [[code](https://github.com/wanghao9610/OV-DINO)]
@@ -475,6 +507,10 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
 - **OV-VG:** Chunlei Wang, Wenquan Feng, Xiangtai Li, Guangliang Cheng, Shuchang Lyu, Binghao Liu, Lijiang Chen, Qi Zhao.
    "OV-VG: A Benchmark for Open-Vocabulary Visual Grounding." arXiv (2023).
   [[paper](https://arxiv.org/abs/2310.14374)] [[code](https://github.com/cv516Buaa/OV-VG)]
+
+- **GTI:** Zhengyuan Yang; Tushar Kumar; Tianlang Chen; Jingsong Su; Jiebo Luo.
+   "Grounding-Tracking-Integration." TCSVT (2021).
+  [[paper](https://ieeexplore.ieee.org/document/9261416)] [[code]( )]
 
   
 
@@ -719,6 +755,10 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
 - **EFAWDet:** Zhenghua Huang; Haiwen Chen; Qian Li; Yaozong Zhang; Chunhua Deng; Xin Xu.
    "EFAWDet: Efficient Frequency-Role Assigned Wavelet-State-Space Fusion for RGBâ€“Infrared Object Detection." TGRS (2026).
   [[paper](https://ieeexplore.ieee.org/document/11719730)] [[code](https://github.com/chenHeaven/EFAWDet)]
+
+- **VID-AMTF:** Yu Wan; Jie Li; Liupeng Lin; Yiliang Li; Yuzeng Chen; Zaiyan Zhang.
+   "An Asymmetric Multitask Framework With Spatial Alignment and Gaussian Soft Detection-Oriented Fusion for Visibleâ€“Infrared Object Detection." TGRS (2026).
+  [[paper](https://ieeexplore.ieee.org/document/11775854)] [[code](https://github.com/KIKYOUWY/VID-AMTF)]
 
 - **FADN:** Xiaomin Liu; Haojie Yin; Haoyu Wang.
    "Overcoming High-Frequency Attenuation in UAV Infrared-Visible Remote Sensing Tiny Object Detection: Frequency-Domain Amplitude-Phase Decoupling Network." TGRS (2026).
