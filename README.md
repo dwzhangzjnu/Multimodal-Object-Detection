@@ -334,10 +334,6 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
    "DVGBench: Implicit-to-Explicit Visual Grounding Benchmark in UAV Imagery with Large Vision-Language Models." ISPRS (2026).
   [[paper](https://arxiv.org/abs/2601.00998)] [[code](https://github.com/VisionXLab/DVGBench)]
 
-- **DVGBench:** Jue Chen, Penghui Huang, Ran Ding, Zhentao Zou, Xue Yang, Xue Jiang, Yue Zhou, Hongxin Yang, Jonathan Li.
-   "Beyond Vision: How Language affects Visual Grounding in UAV Imagery." ISPRS (2026).
-  [[paper](https://isprs-archives.copernicus.org/articles/XLIX-B2-2026/651/2026/isprs-archives-XLIX-B2-2026-651-2026.html)] 
-
 - **GroundAnything:** Qize Yu, Lianrui Fan, Bowen Ping, Xini Ding, Zetian Song, Junbo Niu, Kaixuan Wang, Tianxing Chen, Yue Chen, Minghua He, Yuran Wang, Jie Huang, Haojun Zhang, Min Chen, Hao Li, Wenxuan Song, Ruihai Wu, Xianming Liu, Shilong Liu, Shuchang Zhou, Ping Luo, Shiyu Huang.
    "GroundAnything: Reconciling Parallel Decoding with Precise Visual Grounding at Flash Speed." arXiv (2026).
   [[paper](https://arxiv.org/abs/2609.39600)] [[code](https://groundingpi.github.io/groundanything/)]
