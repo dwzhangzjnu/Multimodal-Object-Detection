@@ -346,6 +346,10 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
    "RSGround-R1: Rethinking Remote Sensing Visual Grounding through Spatial Reasoning." arXiv (2026).
   [[paper](https://arxiv.org/abs/2601.21634)] [[code]( )]
 
+- **W2M:** Yejie Guo, Haobo Yuan, Haotao Wang, Chung-Chi Tsai, Lee Hsin-Ying, Ming-Hsuan Yang.
+   "Words to Masks: Pixel Grounding by Reading Out Pretrained MLLM Representations." arXiv (2026).
+  [[paper](https://arxiv.org/abs/2612.02971)] [[code](https://github.com/gyj155/W2M)]
+
 - **LazyMCoT:** Yifan Wang, Peiming Li, Shiyu Li, Zhiyuan Hu, Xiaochen Yang, Wenming Yang, Yang Tang, Zheng Wei.
    "Focus When Necessary: Adaptive Routing and Collaborative Grounding for Training-Free Visual Grounding." arXiv (2026).
   [[paper](https://arxiv.org/abs/2606.16158)] [[code](https://github.com/TencentBAC/LazyMCoT)]
