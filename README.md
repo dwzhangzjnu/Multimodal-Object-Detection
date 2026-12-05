@@ -382,6 +382,10 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
    "GrabVG: Graph-Attentive Binding for Visual Grounding in UAV Imagery." arXiv (2026).
   [[paper](https://arxiv.org/abs/2608.18996)] [[code]( )]
 
+- **StableVG:** Yu Wan, Zaiyan Zhang, Jie Li, Liupeng Lin, Shaowei Shi, Yi Xiao, Rui Yu, Yao Zhang, Qiangqiang Yuan.
+   "StableVG: Maintaining Language-Target Correspondence for Robust Remote Sensing Visual Grounding." arXiv (2026).
+  [[paper](https://arxiv.org/abs/2612.05066)] [[code](https://github.com/KIKYOUWY/StableVG)]
+
 - **AgroVG+:** Haocheng Li, Juepeng Zheng, Guilong Xiao, Kaiqi Du, Gengmeng Pu, Haohuan Fu, Jianxi Huang.
    "AgroVG+: Generalized Visual Grounding in Agriculture with Region-Supervised Action Generation." arXiv (2026).
   [[paper](https://arxiv.org/abs/2611.29396)] [[code]( )]
