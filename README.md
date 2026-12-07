@@ -191,6 +191,11 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
 
 ### 2027
 
+
+- **SAKI:** Ruosen Liao, Shuo Jin, Siyue Yu, Bingfeng Zhang, Jimin Xiao.
+   "SAKI: Semantic-Aware Mask Distillation for Open-Vocabulary Dense Perception." AAAI (2027).
+  [[paper](https://arxiv.org/abs/2612.06766)] [[code](https://github.com/Rossssson/SAKI)]
+
 - **Ref-YOLO-World:** Yuki Aoki, Hiroo Bekku, Tadashi Okoshi, Jin Nakazawa.
    "Ref-YOLO-World: Decoupling Text-Side Computation for Efficient Referring Expression Comprehension on Edge Devices." WACV (2027).
   [[paper](https://arxiv.org/abs/2611.27756)] [[code](https://github.com/sakusaku3939/Ref-YOLO-World)]
@@ -422,6 +427,10 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
    "NEST: Uncovering and Nesting Unknown Objects in Open-World Object Detection." arXiv (2026).
   [[paper](https://arxiv.org/abs/2611.32981)] [[code](https://github.com/TUM-AVS/NEST)]
 
+- **VL-SAM-V3:** Chih-Chung Liu, Zhiwei Lin, Zhongyu Xia, Yongtao Wang.
+   "VL-SAM-V3: Memory-Guided Visual Priors for Open-World Object Detection." arXiv (2026).
+  [[paper](https://arxiv.org/abs/2605.03456)] [[code]( )]
+
 - **SL-Ground:** Yang-Syu Li, Cheng-Huan Yang, Chia-Yung Jui, Peggy Joy Lu.
    "SL-Ground: Sentence-Level Grounding for Fine-Grained Open-Vocabulary Object Detection." arXiv (2026).
   [[paper](https://arxiv.org/abs/2610.24814)] [[code]( )]
@@ -440,6 +449,10 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
 - **Dynamic-DINO:** Yehao Lu, Minghe Weng, Zekang Xiao, Rui Jiang, Wei Su, Guangcong Zheng, Ping Lu, Xi Li.
    "Dynamic-DINO: Fine-Grained Mixture of Experts Tuning for Real-time Open-Vocabulary Object Detection." ICCV (2025).
   [[paper](https://arxiv.org/abs/2507.17436)] [[code](https://github.com/wengminghe/Dynamic-DINO)]
+
+- **PropVG:** Ming Dai, Wenxuan Cheng, Jiedong Zhuang, Jiang-jiang Liu, Hongshen Zhao, Zhenhua Feng, Wankou Yang.
+   "PropVG: End-to-End Proposal-Driven Visual Grounding with Multi-Granularity Discrimination." ICCV (2025).
+  [[paper](https://arxiv.org/abs/2509.04833)] [[code](https://github.com/Dmmm1997/PropVG)]
 
 - **TCRT.:** Wenbo Chen; Zhen Xu; Ruotao Xu; Si Wu; Hau-San Wong.
    "Task-aware Cross-modal Feature Refinement Transformer with Large Language Models for Visual Grounding." CVPR (2025).
