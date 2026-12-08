@@ -192,6 +192,10 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
 ### 2027
 
 
+- **Ground3:** Ruiqing Yu, Jiancheng Pan, Yanxing Liu, Jiuniu Wang, Wenjia Xu.
+   "Ground3: Large Multimodal Model for Grounded Detection across Optical, SAR, and Text Modalities." AAAI (2027).
+  [[paper](https://arxiv.org/abs/2612.11050)] [[code](https://github.com/IntelliSensing/Ground3)]
+
 - **SAKI:** Ruosen Liao, Shuo Jin, Siyue Yu, Bingfeng Zhang, Jimin Xiao.
    "SAKI: Semantic-Aware Mask Distillation for Open-Vocabulary Dense Perception." AAAI (2027).
   [[paper](https://arxiv.org/abs/2612.06766)] [[code](https://github.com/Rossssson/SAKI)]
@@ -582,6 +586,10 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
    "Verifying Before Enhancing: Target Evidence Chain Verification for Infrared Small Target Detection." arXiv (2026).
   [[paper](https://arxiv.org/abs/2611.25724)] [[code]( )]
 
+- **SG-KAN:** Yiming Zhu, Jianuo Chen, Shuai Yuan, Yecheng Zhao, Meng Yang, Lang Wu, Guangmang Cui, Jufeng Zhao.
+   "Saliency-Conditioned Nonlinear Representation Learning for Infrared Small Target Detection." arXiv (2026).
+  [[paper](https://arxiv.org/abs/2612.11300)] [[code]( )]
+
 - **DiffIRSTD:** Xuelin Qian, Zixuan Wang, Chang Xu, Dingwen Zhang, Junwei Han.
    "Seeing through Denoising: Frequency-guided One-step Denoising for Infrared Small Target Detection." arXiv (2026).
   [[paper](https://arxiv.org/abs/2610.29361)] [[code]( )]
@@ -920,7 +928,11 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
 - **RegisterBridgeMM:** Zian Wang, Hangchuan Liang, Yuehua Chen, Changchun Li, Chaoyi Guo, Mingzhe Liu, Fangming Gu.
    "RegisterBridgeMM: A Register-Centric Framework for RGB-Infrared Object Detection." arXiv (2026).
   [[paper](https://arxiv.org/abs/2608.04833)] [[code]( )]
-  
+
+- **FuseBack:** Xianhui Liu, Kunyu Peng, Siqi Jiang, Qingzhuo Wang, Hanli Wang, Rui Feng.
+   "FuseBack: Fusion-to-Encoder Feedback for RGB-IR Object Detection." arXiv (2026).
+  [[paper](https://arxiv.org/abs/2612.11157)] [[code]( )]
+
 - **JFRDet:** Qi Ming, Yuyang Wang, Mingjing Zhao, Yifan Xiao, Zhixin Guo, Zhiqiang Zhou, Peng Sun, Juan Fang, Fuqiang Yang, Xudong Zhao.
    "Bridging Severe Cross-Modal Misalignment: End-to-End Visible-Infrared Object Detection via Explicit Feature-Domain Affine Registration." arXiv (2026).
   [[paper](https://arxiv.org/abs/2608.10680)] [[code]( )]
@@ -1291,6 +1303,10 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
 - **RCS-Fusion:** Zeyu Wang, Mingyu Ge, Haiyu Song, Haoran Duan.
    "Beyond Spatial-Domain Supervision: A Relation Constrained Space for Multi-Modal Image Fusion." NeurIPS (2026).
   [[paper](https://arxiv.org/abs/2609.38968)] [[code](https://github.com/GMY628/RCS-Fusion)]
+
+- **V2VFusion:** Jiajun Chen, Han Xu, Yunfei Huang, Zhuoya Zhang, Guangcan Liu, Jiayi Ma.
+   "V2VFusion: Text-Controlled Video-to-Video Diffusion for Degradation-Aware Video Fusion." NeurIPS (2026).
+  [[paper](https://arxiv.org/abs/2611.27063)] [[code](https://github.com/ChenDoubleJ/V2VFusion)]
 
 - **SIDFusion:** Zeyu Wang, Jiayu Wang, Haiyu Song, Haoran Duan.
    "When Integral Meets Decomposition: A Signal-Level Self-Supervised Feature Decompose Paradigm for Multi-Modal Image Fusion." NeurIPS (2026).
