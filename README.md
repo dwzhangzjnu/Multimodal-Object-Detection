@@ -239,6 +239,10 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
    "Visual Grounding First, Multimodal In-context Learning Follows." NeurIPS (2026).
   [[paper](https://arxiv.org/abs/2610.30592)] [[code]( )]
 
+- **CAVE:** Jun-Woo Heo, Chang-Sik Woo, Gyeong-Moon Park.
+   "Training-Free Open World Object Detection." NeurIPS (2026).
+  [[paper](https://arxiv.org/abs/2612.12499)] [[code]( )]
+
 - **RSP:** Cagri Gungor, Qingshuang Chen, Hongda Mao, Chi Zhang, Yelin Kim.
    "Reasoning-based Spatial Prior (RSP): Learning Spatial Priors from Multimodal LLMs for Object Detection." NeurIPS (2026).
   [[paper](https://openreview.net/forum?id=Fv4YeGg2aV)] [[code]( )]
@@ -857,6 +861,10 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
    "LDFE: Laplacian Decoupled Feature Enhancement block for dual-stream CNN-based RGB-IR object detection." PR (2026).
   [[paper](https://www.sciencedirect.com/science/article/pii/S0031320326009003)] [[code]( )]
 
+- **FREYA:** Xiaoyu Cai, Linyuan He, Shiping Ma, Keming Bai, Jiahao Dang.
+   "FREYA: Frequency-Guided Parallel Dual-Domain Fusion Method for visible-infrared object detection." PR (2026).
+  [[paper](https://www.sciencedirect.com/science/article/pii/S0031320326024714)] [[code]( )]
+
 - **MKP:** You Ma, Lin Chai, Shihan Mao, Yucheng Zhang.
    "Learning modality knowledge with proxy for RGB-Infrared object detection." PR (2026).
   [[paper](https://www.sciencedirect.com/science/article/pii/S0031320326001925)] [[code]( )]
@@ -1200,6 +1208,10 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
    "PointEvent: Rethinking Event-based Tiny Object Detection via Serialized Motion Evidence Accumulation." arXiv (2026).
   [[paper](https://arxiv.org/abs/2609.20066)] [[code](https://github.com/wzz-z/PointEvent)]
 
+- **LeDet:** Feiyu Ji, Tianxiang Huang, Xiaojun Wei, Lei Han, Mengqi Ji, Xiaokang Yang, Xiaoyun Yuan.
+   "LeDet: Low-Latency Event-Wise Detection of Small Objects." arXiv (2026).
+  [[paper](https://arxiv.org/abs/2612.12418)] [[code]( )]
+
 - **Ev-DTAD:** Meisen Wang, Hao Deng, Wei Bao, Chengjie Wang, Zhiqiang Tian, Shaoyi Du, Siqi Li, Yue Gao.
    "Rethinking Event-Based Object Detection through Representation-Level Temporal Aggregation and Model-Level Hypergraph Reasoning." arXiv (2026).
   [[paper](https://arxiv.org/abs/2605.08825)] [[code](https://github.com/meisenwang/Ev-DTAD)]
@@ -1207,7 +1219,8 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
 - **Sequence-SOD:** Katharina Bendig, RenÃ© Schuster, Didier Stricker.
    "Sequence-SOD: Bio-inspired Sequence-aware Spiking ObjectDetection for Event Cameras." Cognitive Computation (2026).
   [[paper](https://arxiv.org/abs/2607.26703)] [[code]( )]
-  
+
+
 ### 2025
 
 - **EvDET200K/MvHeat-DET:** Xiao Wang, Yu Jin, Wentao Wu, Wei Zhang, Lin Zhu, Bo Jiang, Yonghong Tian.
@@ -1257,6 +1270,18 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
 
 ### 2027
 
+- **SDVIFusion:** Meng Ma, Yafei Zhang, Huafeng Li, Wen Wang, Pu Li, Minghong Xie.
+   "SDVIFusion: Visible-Only Infrared-Visible Image Fusion for Scalable Downstream Tasks." AAAI (2027).
+  [[paper](https://arxiv.org/abs/2612.12813)] [[code](https://github.com/harukiv/SDVIFusion)]
+
+- **CoGate:** Xue Wang, Chengchao Wang, Cong Bi, Runzhuo Ma, Zheng Guan, Wenhua Qian.
+   "Counterfactual Complementarity Gating for Infrared and Visible Image Fusion." AAAI (2027).
+  [[paper](https://arxiv.org/abs/2612.12683)] [[code](https://github.com/wang-x-1997/CoGate)]
+
+- **SCUN:** Xue Wang, Chengchao Wang, Cong Bi, Runzhuo Ma, Wenhua Qian, Zheng Guan.
+   "Saliency-Constrained Feature-domain Unfolding Network for Infrared-Visible Image Fusion." AAAI (2027).
+  [[paper](https://arxiv.org/abs/2612.12699)] [[code]( )]
+
 - **IDFusion:** Kaicheng Xu, Peng Liu, Congxuan Zhang, An Wei, Zhen Chen, Ke Lu, Weiming Hu.
    "IDFusion: Illumination-guided dual-branch learning for infrared and visible image fusion." PR (2027).
   [[paper](https://www.sciencedirect.com/science/article/pii/S0031320326023101)] [[code](https://github.com/Kylesesa/IDFusion)]
@@ -1275,6 +1300,14 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
 - **AMG-Fuse:** Xilai Li, Xiaosong Li, Haishu Tan, Tao Ye, Huafeng Li, Hongbin Wang.
    "Multi-modality Image Fusion under Adverse Weather: Mask-Guided Feature Restoration and Interaction." ECCV (2026).
   [[paper](https://arxiv.org/abs/2606.26812)] [[code](https://github.com/ixilai/AMG-Fuse)]
+
+- **DCMIF:** Yafei Zhang, Meng Ma, Huafeng Li, Yu Liu.
+   "Missing No More: Dictionary-Guided Cross-Modal Image Fusion under Missing Infrared." CVPR (2026).
+  [[paper](https://arxiv.org/abs/2603.08018)] [[code](https://github.com/harukiv/DCMIF)]
+
+- **ISFL:** Xue Wang, Zheng Guan, Wenhua Qian, Chengchao Wang, Runzhuo Ma.
+   "Multi-Modal Image Fusion via Intervention-Stable Feature Learning." CVPR (2026).
+  [[paper](https://arxiv.org/abs/2603.23272)] [[code](https://github.com/wang-x-1997/Multi-Modal-Image-Fusion-via-Intervention-Stable-Feature-Learning)]
 
 - **TEDFusion:** Huan Kang, Hui Li, Tianyang Xu, Tao Zhou, Xiao-Jun Wu, Josef Kittler.
    "Text-Driven Fusion for Infrared and Visible Images: Achieving Image Scene Adaptation on Hyperbolic Space." ICML (2026).
