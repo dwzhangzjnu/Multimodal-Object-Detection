@@ -103,7 +103,11 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
 - **LoRA-DETR:** Yiwei Zhang, Jin Gao, Hanshi Wang, Fudong Ge, Guan Luo, Weiming Hu, Zhipeng Zhang.
    "Integrating Diverse Assignment Strategies into DETRs." AAAI (2026).
   [[paper](https://arxiv.org/abs/2601.09247)] [[code](https://github.com/Z1zyw/LoRA-DETR)]
-  
+
+- **H2-DETR:** Longfei Liu, Yuting Li, Zhe Feng, Ke Ye, Shixiong Kai, Dexiong Chen, Weiran Huang, Xuanlong Yu, Xi Shen.
+   "H2-DETR: Hierarchical Hybrid Vision Transformer for Real-Time Object Detection." arXiv (2026).
+  [[paper](https://arxiv.org/abs/2612.14489)] [[code](https://intellindust-ai-lab.github.io/projects/H2-DETR/)]
+
 - **RT-DETR-World:** Yupeng Zhang, Ziyi Zhao, Juntao Cheng, Sheng Wang, Ningnan Guo, Ruize Han, Liang Wan.
    "RT-DETR-World: Transferring Rich LLM Semantics to Real-Time Open-Vocabulary Detection." arXiv (2026).
   [[paper](https://arxiv.org/abs/2610.09502)] [[code]( )]
@@ -158,6 +162,10 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
 
 
 ### Foundation Model and Others
+
+- **SpikeDet:** Jianshu Zhang, Yuji Ren, Wei Huang, Xinzhe Yuan, Zhuo Chen, Nanyang Ye, Qinying Gu.
+   "Unleashing SNNs for Object Detection with Time-Modulated Neuron and Dual-Stream Spiking Attention." AAAI (2027).
+  [[paper](https://arxiv.org/abs/2612.14713)] [[code](https://github.com/OpenImagingLab/SpikeDet_AAAI27)]
 
 - **C2FXNet:** Tianle Fang, Zhenbing Liu, Chong Yin, Bolun Li, Haoxiang Lu.
    "C2FXNet: Coarse-to-Fine Scene Expert for Unified Object Detection across Adverse Weather." ACM MM (2026).
@@ -1270,6 +1278,10 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
 
 ### 2027
 
+- **EvoMAN:** Enlong Wang, Jiawei Li, Yunpeng Hua, Hongwei Yu, Yudong Zhang, Yuchen Ding, Xiaowen Zhang, Wei Wang, Jiansheng Chen.
+   "EvoMAN: An Evolution-Driven Memory-Augmented Network for Infrared and Visible Video Fusion." AAAI (2027).
+  [[paper](https://arxiv.org/abs/2612.14183)] [[code](https://github.com/EnLong-wang/EvoMAN)]
+
 - **SDVIFusion:** Meng Ma, Yafei Zhang, Huafeng Li, Wen Wang, Pu Li, Minghong Xie.
    "SDVIFusion: Visible-Only Infrared-Visible Image Fusion for Scalable Downstream Tasks." AAAI (2027).
   [[paper](https://arxiv.org/abs/2612.12813)] [[code](https://github.com/harukiv/SDVIFusion)]
@@ -1281,6 +1293,10 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
 - **SCUN:** Xue Wang, Chengchao Wang, Cong Bi, Runzhuo Ma, Wenhua Qian, Zheng Guan.
    "Saliency-Constrained Feature-domain Unfolding Network for Infrared-Visible Image Fusion." AAAI (2027).
   [[paper](https://arxiv.org/abs/2612.12699)] [[code]( )]
+
+- **CADFusion:** Hongwei Yu, Daoqing Zha, Jiawei Li, Yudong Zhang, Xiaowen Zhang, Yancheng Bai, Lei Sun.
+   "Recovering Degradations with Generative Models: A Consistency-Aware Distillation Network for Infrared and Visible Image Fusion." AAAI (2027).
+  [[paper](https://arxiv.org/abs/2612.14148)] [[code]( )]
 
 - **IDFusion:** Kaicheng Xu, Peng Liu, Congxuan Zhang, An Wei, Zhen Chen, Ke Lu, Weiming Hu.
    "IDFusion: Illumination-guided dual-branch learning for infrared and visible image fusion." PR (2027).
@@ -1461,6 +1477,10 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
    "Frequency-Decoupled and Intensity-Aware Infrared and Low-Light Visible Image Fusion via Retinex-Space Contrastive Constraints." INFFUS (2026).
   [[paper](https://www.sciencedirect.com/science/article/pii/S1566253526006986)] [[code](https://github.com/HeDan-11/FDIAFusion)]
 
+- **PTFuse:** Jianpu Liu, Yang Yang, Yue Lang, Di Miao, Mo Chen.
+   "PTFuse: Prompt-Guided Third-Party Modality Exploration for Infrared-Visible Image Fusion." IoTJ (2026).
+  [[paper](https://arxiv.org/abs/2612.14971)] [[code](https://github.com/liujianpu/PTFuse)]
+
 - **Win-Win Fusion:** Hao Zhang, Xuhui Zuo, Jiayi Ma.
    "Win-Win Fusion: Multi-Modal Image Fusion with Visual-Semantic Collaboration." arXiv (2026).
   [[paper](https://arxiv.org/abs/2610.12887)] [[code](https://github.com/HaoZhang1018/W2F)]
@@ -1472,6 +1492,10 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
 - **ProtoFusion:** Pengwei Liang, Junjun Jiang, Junhui Hou.
    "ProtoFusion: Protocol-Guided Prompt Refinement for Generative Infrared and Visible Image Fusion." arXiv (2026).
   [[paper](https://arxiv.org/abs/2611.02877)] [[code](https://erfect2020.github.io/ProtoFusion/)]
+
+- **ChangeVF:** Jianpu Liu, Yang Yang, Fenglu Zhang, Yue Lang.
+   "ChangeVF: Modeling Divergent Source Changes for Infrared-Visible Video Fusion." arXiv (2026).
+  [[paper](https://arxiv.org/abs/2612.14942)] [[code](https://github.com/liujianpu/ChangeVF)]
 
 - **TrajLite-Fuse:** Chusheng Fang, Xilai Li, Hang Liu, Haishu Tan, Huafeng Li, Xiaosong Li.
    "Keeping Targets on Track: Evidence-Grounded Lightweight Infrared-Visible Video Fusion." arXiv (2026).
