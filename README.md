@@ -552,6 +552,13 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
 [[Awesome Infrared Small Targets](https://github.com/Tianfang-Zhang/awesome-infrared-small-targets)]
 
 
+### 2027
+
+- **TGSMNet:** Xiang Zhou, Ruojing Li, Yingqian Wang, Xin Zhang, Xinyi Ying, Huaiyu Chen, Jun Chen.
+   "Asymmetric Temporal Modulation Distillation for Streaming Multi-Frame Infrared Small Target Detection." AAAI (2027).
+  [[paper](https://arxiv.org/abs/2612.10663)] [[code](https://github.com/timereader1/TGSMNet-ATMD)]
+
+
 ### 2026
 
 - **ADGNet:** Tongtong Wang, Mingzhu Xu, Chenglong Yu, Jing Wang, Xiaohui Lin, Weili Guan.
@@ -585,6 +592,10 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
 - **DGSPNet:** Zixuan Wang, Haoran Sun, Jiaming Lu, Wenxuan Wang, Zhongling Huang, Dingwen Zhang, Xuelin Qian, Junwei Han.
    "Dual-Granularity Semantic Prompting for Language Guidance Infrared Small Target Detection." TGRS (2026).
   [[paper](https://arxiv.org/abs/2511.19306)] [[code]( )]
+
+- **IRSTD-Agent:** Yimin Fu, Songbo Wang, Baicheng Pan, Shangke Ouyang, Zhunga Liu, Michael K. Ng.
+   "IRSTD-Agent: From Visual Perception to Interactive Cognition of Infrared Small Targets." arXiv (2026).
+  [[paper](https://arxiv.org/abs/2612.16212)] [[code](https://github.com/fuyimin96/IRSTD-Agent)]
 
 - **IRSTD-Agent:** Jiawen Xi, Yu Zhang, Tianyi Zhao, Zhu Liu, Maoxun Yuan, Xingxing Wei.
    "IRSTD-Agent: Agentic Infrared Small Target Detection via Zoom-Guided Interaction Learning." arXiv (2026).
@@ -629,6 +640,10 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
 [[Multispectral Object Detection](https://github.com/DocF/MOD-ZOO)]
 
 ### 2027
+
+- **RECON:** Peiran Peng, Zhenghao Hu, Shiqi Huang, Haolin Song, Runqin Xu, Pin Lv.
+   "RECON: A Recover-and-Convert Network for RGBT Tiny Object Detection." AAAI (2027).
+  [[paper](https://arxiv.org/abs/2612.16106)] [[code](https://github.com/Troy-peng-0327/RECON-release)]
 
 - **CSC:** Siqi Jiang, Xianhui Liu, Lingyun Hu.
    "Beyond Missing Information: Contamination Control and Cross-State Calibration for Missing-Modality RGB-IR Object Detection." AAAI (2027).
@@ -1436,6 +1451,10 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
 - **Fast-EPFuse:** Fusheng Li; Yuzhen Niu; Wenxi Liu; Rui Xu; Huangbiao Xu; Tiesong Zhao.
    "Fast-EPFuse: Explicit Priors for Lightweight and Interpretable Infrared and Visible Image Fusion." TCSVT (2026).
   [[paper](https://ieeexplore.ieee.org/document/11721194)] [[code]( )]
+
+- **PTFusion:** Xinyu Liu; Rui Ming; Zhiwei Wu; Zongjuan Li; Xiangyang Miao; Fengying Wu.
+   "Towards Universal Image Fusion: A Cross-Domain Prompt Tuning Framework with Dynamic Dictionary Learning." TCSVT (2026).
+  [[paper](https://ieeexplore.ieee.org/document/11810731)] [[code]( )]
 
 - **SpikeVFuse:** Muhang Cheng; Hongwei Mo.
    "SpikeVFuse: Enhancing Infrared and Visible Image Fusion with Spiking Neural Networks." TMM (2026).
