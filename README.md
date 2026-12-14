@@ -68,6 +68,10 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
 
 ### DETR Series
 
+- **DAMoE-DETR:** Chao Dong, Xi Xu, Song-Liang Pan, Sichuang Li, Bo-Wen Zhang, Junran Peng, Xiaobin Zhu.
+   "DAMoE-DETR: Adaptive Mixture-of-Experts Feature Transformation for Density-Heterogeneous Tiny Object Detection." AAAI (2027).
+  [[paper](https://arxiv.org/abs/2612.18621)] [[code]( )]
+
 - **RT-DETRv4:** Zijun Liao, Yian Zhao, Xin Shan, Yu Yan, Chang Liu, Lei Lu, Xiangyang Ji, Jie Chen.
    "RT-DETRv4: Painlessly Furthering Real-Time Object Detection with Vision Foundation Models." ECCV (2026).
   [[paper](https://arxiv.org/abs/2510.25257)] [[code](https://github.com/RT-DETRs/RT-DETRv4)]
@@ -166,6 +170,10 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
 - **SpikeDet:** Jianshu Zhang, Yuji Ren, Wei Huang, Xinzhe Yuan, Zhuo Chen, Nanyang Ye, Qinying Gu.
    "Unleashing SNNs for Object Detection with Time-Modulated Neuron and Dual-Stream Spiking Attention." AAAI (2027).
   [[paper](https://arxiv.org/abs/2612.14713)] [[code](https://github.com/OpenImagingLab/SpikeDet_AAAI27)]
+
+- **AntiUAV3D:** Shuai Tang, Muye Li, Jiale Wang, Shenghui Huang, Hai Wu, Qingyao Wu, Ke Chen.
+   "AntiUAV3D: A Large-Scale Benchmark for Monocular 3D UAV Detection in the Wild." AAAI (2027).
+  [[paper](https://arxiv.org/abs/2612.18553)] [[code](https://github.com/stanginch/AntiUAV3D)]
 
 - **C2FXNet:** Tianle Fang, Zhenbing Liu, Chong Yin, Bolun Li, Haoxiang Lu.
    "C2FXNet: Coarse-to-Fine Scene Expert for Unified Object Detection across Adverse Weather." ACM MM (2026).
@@ -362,6 +370,10 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
 - **RGBX-R1:** Jiahe Wu, Bing Cao, Qilong Wang, Qinghua Hu, Dongdong Li, Pengfei Zhu.
    "RGBX-R1: Visual Modality Chain-of-Thought Guided Reinforcement Learning for Multimodal Grounding." arXiv (2026).
   [[paper](https://arxiv.org/abs/2602.00504)] [[code]( )]
+
+- **R2EC:** Zongjian Wu, Tong Zhang, Shijie Zhang, Lei Zhang.
+   "R2EC: A Reasoning-centric Referring Expression Comprehension Benchmark with Progressive Reasoning Agent." arXiv (2026).
+  [[paper](https://arxiv.org/abs/2612.17905)] [[code](https://zongjianwu.github.io/R2EC/)]
 
 - **RSGround-R1:** Shiqi Huang, Shuting He, Bihan Wen.
    "RSGround-R1: Rethinking Remote Sensing Visual Grounding through Spatial Reasoning." arXiv (2026).
@@ -644,6 +656,10 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
 - **RECON:** Peiran Peng, Zhenghao Hu, Shiqi Huang, Haolin Song, Runqin Xu, Pin Lv.
    "RECON: A Recover-and-Convert Network for RGBT Tiny Object Detection." AAAI (2027).
   [[paper](https://arxiv.org/abs/2612.16106)] [[code](https://github.com/Troy-peng-0327/RECON-release)]
+
+- **SCAI:** Chao Dong, Xi Xu, Song-Liang Pan, Sichuang Li, Bo-Wen Zhang, Junran Peng, Xiaobin Zhu, Xu-Cheng Yin.
+   "Missing Modality Is Not Vital: Bidirectional Shared-Coordinate Imputation for Robust RGB-IR Detection." AAAI (2027).
+  [[paper](https://arxiv.org/abs/2612.18659)] [[code]( )]
 
 - **CSC:** Siqi Jiang, Xianhui Liu, Lingyun Hu.
    "Beyond Missing Information: Contamination Control and Cross-State Calibration for Missing-Modality RGB-IR Object Detection." AAAI (2027).
@@ -1296,6 +1312,10 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
 - **EvoMAN:** Enlong Wang, Jiawei Li, Yunpeng Hua, Hongwei Yu, Yudong Zhang, Yuchen Ding, Xiaowen Zhang, Wei Wang, Jiansheng Chen.
    "EvoMAN: An Evolution-Driven Memory-Augmented Network for Infrared and Visible Video Fusion." AAAI (2027).
   [[paper](https://arxiv.org/abs/2612.14183)] [[code](https://github.com/EnLong-wang/EvoMAN)]
+
+- **PTLUT-Fuse:** Xilai Li, Chusheng Fang, Yang Liu, Huafeng Li, Haishu Tan, Xiaosong Li.
+   "PTLUT-Fuse: Persistent State-Conditioned Lookup Dynamics for Efficient Infrared-Visible Video Fusion." AAAI (2027).
+  [[paper](https://arxiv.org/abs/2612.18234)] [[code](https://github.com/ixilai/PTLUT-Fuse)]
 
 - **SDVIFusion:** Meng Ma, Yafei Zhang, Huafeng Li, Wen Wang, Pu Li, Minghong Xie.
    "SDVIFusion: Visible-Only Infrared-Visible Image Fusion for Scalable Downstream Tasks." AAAI (2027).
