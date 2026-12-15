@@ -371,6 +371,10 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
    "RGBX-R1: Visual Modality Chain-of-Thought Guided Reinforcement Learning for Multimodal Grounding." arXiv (2026).
   [[paper](https://arxiv.org/abs/2602.00504)] [[code]( )]
 
+- **VG-Refiner:** Yuji Wang, Wenlong Liu, Jingxuan Niu, Haoji Zhang, Haonan Jiang, Ao Li, Yansong Tang.
+   "VG-Refiner: Towards Tool-Refined Referring Grounded Reasoning via Agentic Reinforcement Learning." arXiv (2026).
+  [[paper](https://arxiv.org/abs/2512.06373)] [[code](https://github.com/VoyageWang/VG-Refiner)]
+
 - **R2EC:** Zongjian Wu, Tong Zhang, Shijie Zhang, Lei Zhang.
    "R2EC: A Reasoning-centric Referring Expression Comprehension Benchmark with Progressive Reasoning Agent." arXiv (2026).
   [[paper](https://arxiv.org/abs/2612.17905)] [[code](https://zongjianwu.github.io/R2EC/)]
@@ -382,6 +386,10 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
 - **W2M:** Yejie Guo, Haobo Yuan, Haotao Wang, Chung-Chi Tsai, Lee Hsin-Ying, Ming-Hsuan Yang.
    "Words to Masks: Pixel Grounding by Reading Out Pretrained MLLM Representations." arXiv (2026).
   [[paper](https://arxiv.org/abs/2612.02971)] [[code](https://github.com/gyj155/W2M)]
+
+- **Grounding-TTA:** Xianbin Yang, Yifan Xu, Linhui Xiao, Jianhao Huang, Xiaoshan Yang, Changsheng Xu.
+   "Grounding-TTA: Test-Time Adaptation for Visual Grounding with Adaptive Bi-Contextual Self-Consistency Learning." arXiv (2026).
+  [[paper](https://arxiv.org/abs/2612.20839)] [[code](https://github.com/yangxianbin666/Grounding-TTA)]
 
 - **LazyMCoT:** Yifan Wang, Peiming Li, Shiyu Li, Zhiyuan Hu, Xiaochen Yang, Wenming Yang, Yang Tang, Zheng Wei.
    "Focus When Necessary: Adaptive Routing and Collaborative Grounding for Training-Free Visual Grounding." arXiv (2026).
@@ -434,6 +442,10 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
 - **OTA-Det:** Guoting Wei, Xia Yuan, Yang Zhou, Haizhao Jing, Yu Liu, Xianbiao Qi, Chunxia Zhao, Haokui Zhang, Rong Xiao.
    "Open-Text Aerial Detection: A Unified Framework For Aerial Visual Grounding And Detection." arXiv (2026).
   [[paper](https://arxiv.org/abs/2602.07827)] [[code]( )]
+
+- **RG-DINO	:** Haoran Zhu, Wen Yang, Chang Xu, Ruixiang Zhang, Chengfeng Liu, Fang Xu, Gui-Song Xia.
+   "Learning Robust Visual Grounding from Noisy Referring Expressions and Bounding Boxes." arXiv (2026).
+  [[paper](https://arxiv.org/abs/2612.21293)] [[code](https://zhuhaoraneis.github.io/RGDINO/)]
 
 - **O2-VG:** Zeyu Ding, Yong Zhou, Jiaqi Zhao, Wen-Liang Du, Xixi Li, Hancheng Zhu, Rui Yao, Abdulmotaleb El Saddik.
    "A Unified Framework and Dataset for Oriented Object Visual Grounding in Remote Sensing." arXiv (2026).
