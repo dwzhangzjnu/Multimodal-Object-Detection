@@ -968,6 +968,10 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
    "Residual Optimal Transport-Based Experts Collaboration Towards Modality-Aware Infrared-Visible Object Detection." arXiv (2026).
   [[paper](https://arxiv.org/abs/2609.03516)] [[code]( )]
 
+- **MS-SAM:** Maoxun Yuan, Qihao Xu, Tianyi Zhao, Xingxing Wei.
+   "Stronger Together, Robust Apart? Rethinking Modality Robustness in Multimodal Object Detection." arXiv (2026).
+  [[paper](https://arxiv.org/abs/2612.24651)] [[code]( )]
+
 - **Admoab-DETR:** Wenchao Li, Haoran Jia, Shuyuan Wen, Keyan Chen.
    "Admoab-DETR: Resolution-Tiered Fusion for Infrared-Visible Object Detection with Missing Modalities." arXiv (2026).
   [[paper](https://arxiv.org/abs/2611.34163)] [[code](https://github.com/liwenchao0615/Admoab-DETR)]
@@ -1329,6 +1333,10 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
    "PTLUT-Fuse: Persistent State-Conditioned Lookup Dynamics for Efficient Infrared-Visible Video Fusion." AAAI (2027).
   [[paper](https://arxiv.org/abs/2612.18234)] [[code](https://github.com/ixilai/PTLUT-Fuse)]
 
+- **OFIM:** Xinyang Deng, Zeyu Wang, Kedi Lyu.
+   "OFIM: An Optical Flow-Driven Frame Interpolation Model for Infrared-Visible Video Fusion." AAAI (2027).
+  [[paper](https://arxiv.org/abs/2612.24024)] [[code](https://github.com/dxy101316/OFIM)]
+
 - **SDVIFusion:** Meng Ma, Yafei Zhang, Huafeng Li, Wen Wang, Pu Li, Minghong Xie.
    "SDVIFusion: Visible-Only Infrared-Visible Image Fusion for Scalable Downstream Tasks." AAAI (2027).
   [[paper](https://arxiv.org/abs/2612.12813)] [[code](https://github.com/harukiv/SDVIFusion)]
@@ -1344,6 +1352,10 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
 - **CADFusion:** Hongwei Yu, Daoqing Zha, Jiawei Li, Yudong Zhang, Xiaowen Zhang, Yancheng Bai, Lei Sun.
    "Recovering Degradations with Generative Models: A Consistency-Aware Distillation Network for Infrared and Visible Image Fusion." AAAI (2027).
   [[paper](https://arxiv.org/abs/2612.14148)] [[code]( )]
+
+- **SMG-Fusion:** Yang Shen, Sunyan Hong, Jun He, Jing Yu, Billy Chiu, Haiyang Chi.
+   "SMG-Fusion: A Superpixel-Guided Mixture of Experts Graph Network for infrared and visible image fusion." PR (2027).
+  [[paper](https://www.sciencedirect.com/science/article/pii/S0031320326024088)] [[code](https://github.com/Sheny127/SMGFusion)]
 
 - **IDFusion:** Kaicheng Xu, Peng Liu, Congxuan Zhang, An Wei, Zhen Chen, Ke Lu, Weiming Hu.
    "IDFusion: Illumination-guided dual-branch learning for infrared and visible image fusion." PR (2027).
