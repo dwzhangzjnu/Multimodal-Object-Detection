@@ -72,6 +72,10 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
    "DAMoE-DETR: Adaptive Mixture-of-Experts Feature Transformation for Density-Heterogeneous Tiny Object Detection." AAAI (2027).
   [[paper](https://arxiv.org/abs/2612.18621)] [[code]( )]
 
+- **LiG-DETR:** Yupeng Zhang, Fangzhuo Gao, Juntao Cheng, Ziyi Zhao, Liang Wan, Ruize Han.
+   "LiG-DETR: Local-in-Global Reassembly in Latent Space for Aerial Object Detection." ICLR (2027).
+  [[paper](https://arxiv.org/abs/2610.09511)] [[code]( )]
+
 - **RT-DETRv4:** Zijun Liao, Yian Zhao, Xin Shan, Yu Yan, Chang Liu, Lei Lu, Xiangyang Ji, Jie Chen.
    "RT-DETRv4: Painlessly Furthering Real-Time Object Detection with Vision Foundation Models." ECCV (2026).
   [[paper](https://arxiv.org/abs/2510.25257)] [[code](https://github.com/RT-DETRs/RT-DETRv4)]
@@ -115,10 +119,6 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
 - **RT-DETR-World:** Yupeng Zhang, Ziyi Zhao, Juntao Cheng, Sheng Wang, Ningnan Guo, Ruize Han, Liang Wan.
    "RT-DETR-World: Transferring Rich LLM Semantics to Real-Time Open-Vocabulary Detection." arXiv (2026).
   [[paper](https://arxiv.org/abs/2610.09502)] [[code]( )]
-
-- **LiG-DETR:** Yupeng Zhang, Fangzhuo Gao, Juntao Cheng, Ziyi Zhao, Liang Wan, Ruize Han.
-   "LiG-DETR: Local-in-Global Reassembly in Latent Space for Aerial Object Detection." arXiv (2026).
-  [[paper](https://arxiv.org/abs/2610.09511)] [[code]( )]
 
 - **UAV-DETR:** Jun Yang, Dong Wang, Hongxu Yin, Hongpeng Li, Jianxiong Yu.
    "UAV-DETR: DETR for Anti-Drone Target Detection." arXiv (2026).
@@ -215,6 +215,14 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
 - **SAKI:** Ruosen Liao, Shuo Jin, Siyue Yu, Bingfeng Zhang, Jimin Xiao.
    "SAKI: Semantic-Aware Mask Distillation for Open-Vocabulary Dense Perception." AAAI (2027).
   [[paper](https://arxiv.org/abs/2612.06766)] [[code](https://github.com/Rossssson/SAKI)]
+
+- **TCFDistill:** Xiangqi Chen, Linhui Xiao, Liyuan Chen, Dawei Zhang, Chengzhuan Yang, Yanchao Wang, Zhonglong Zheng.
+   "Target-Centric Frequency Distillation: Learning Spectrally Aligned Representations for RGB-T Visual Grounding." ICLR (2027).
+  [[paper](https://openreview.net/forum?id=k497d9PXFm)] [[code]( )]
+
+- **GroundPO:** .
+   "GroundPO: Policy Optimization via Internalization and Distillation for Visual Grounding." ICLR (2027).
+  [[paper](https://openreview.net/forum?id=CjcfTtwzfF)] [[code]( )]
 
 - **Ref-YOLO-World:** Yuki Aoki, Hiroo Bekku, Tadashi Okoshi, Jin Nakazawa.
    "Ref-YOLO-World: Decoupling Text-Side Computation for Efficient Referring Expression Comprehension on Edge Devices." WACV (2027).
@@ -688,6 +696,14 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
 - **CamoShift:** Yueqi Zhu, Qi Ming, Guo Cheng, Yongkang Zhang, Feiran Liu, Juan Fang, Jiahuan Zhou, Jiangmeng Li, Yuhan Zhang.
    "Stealthy in Semantics, Antagonistic in Space: Attacking Visible-Infrared Object Detectors via Object-Level Misalignment." AAAI (2027).
   [[paper](https://arxiv.org/abs/2609.18133)] [[code]( )]
+
+- **AnyVIA:** .
+   "AnyVIA: A Universal Visible-Infrared Adapter for UAV Perception." ICLR (2027).
+  [[paper](https://openreview.net/forum?id=Yo57XNCOA2)] [[code]( )]
+
+- **TF-DETR:** .
+   "TF-DETR: Task-Factor Representation for RGB-X Object Detection." ICLR (2027).
+  [[paper](https://openreview.net/forum?id=imsHQJ18k8)] [[code]( )]
 
 - **FDMF:** Hongyu Sun, Mingxing Jia, Yilong Dou, Jiaxu Zhao, Dapeng Niu.
    "Frequency-Decoupled Multimodal Fusion with scale-aware interaction for visibleâ€“infrared object detection." PR (2027).
@@ -1213,6 +1229,13 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
 ## RGB-Event Object Detection 
 
 
+### 2027
+
+- **PRED:** .
+   "PRED: Predicting Latent Image Features for High-Frequency RGB-Event Object Detection." ICLR (2027).
+  [[paper](https://openreview.net/forum?id=RVwzfd0hd6)] [[code]( )]
+
+
 ### 2026
 
 - **SPFD:** Keyao Wang, Shuai Liu, Hengda Shi, Lukui Shi, Haiyong Chen.
@@ -1360,6 +1383,14 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
 - **CADFusion:** Hongwei Yu, Daoqing Zha, Jiawei Li, Yudong Zhang, Xiaowen Zhang, Yancheng Bai, Lei Sun.
    "Recovering Degradations with Generative Models: A Consistency-Aware Distillation Network for Infrared and Visible Image Fusion." AAAI (2027).
   [[paper](https://arxiv.org/abs/2612.14148)] [[code]( )]
+
+- **AgentVIF:** .
+   "AgentVIF: Event-Aware Multi-Agent Adaptation to Dynamic Degradations in Visibleâ€“Infrared Video Fusion." ICLR (2027).
+  [[paper](https://openreview.net/forum?id=L7Wb1kiRMq)] [[code]( )]
+
+- **MambaVF:** .
+   "MambaVF: State Space Model for Efficient Video Fusion." ICLR (2027).
+  [[paper](https://openreview.net/forum?id=QXTxI3zaeQ)] [[code]( )]
 
 - **SMG-Fusion:** Yang Shen, Sunyan Hong, Jun He, Jing Yu, Billy Chiu, Haiyang Chi.
    "SMG-Fusion: A Superpixel-Guided Mixture of Experts Graph Network for infrared and visible image fusion." PR (2027).
