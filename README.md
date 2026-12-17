@@ -227,6 +227,10 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
    "RGBT-GroundBench: Visual Grounding Beyond RGB in Complex Real-World Scenarios." ECCV (2026).
   [[paper](https://arxiv.org/abs/2512.24561)] [[code](https://github.com/crazyxiaoxi/RGBT-GroundBench)]
 
+- **MA-OPD:** Jiawen Xi, Tianyi Zhao, Xue Yang, Maoxun Yuan, Xingxing Wei.
+   "General-to-Specific Knowledge Transfer: Modality-Aware On-Policy Distillation for Compact RGB-T Vision-Language Models." arXiv (2026).
+  [[paper](https://arxiv.org/abs/2612.26839)] [[code]( )]
+
 - **OP-HRG:** Kazi Sajeed Mehrab, Hani Alomari, Najibul Haque Sarker, Chia-Wei Tang, Zaber Ibn Abdul Hakim, Anuj Karpatne, Chris Thomas .
    "Reasoning-Guided Part-Level Visual Grounding via Reinforcement Learning." ECCV (2026).
   [[paper](https://link.springer.com/chapter/10.1007/978-3-032-37383-0_34)] [[code](https://github.com/sajeedmehrab/op-hrg)]
@@ -1317,7 +1321,11 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
 - **RSFusionDet:** Zhuoyan Liu, Yihan Wang, Bo Wang, Bing Wang, Ye Li.
    "RSFusionDet: Underwater RGB-Sonar Multimodal Object Detection." arXiv (2026).
   [[paper](https://arxiv.org/abs/2608.25367)] [[code](https://github.com/LEFTeyex/RSFusionDet)]
-  
+
+- **PGFDet:** Yi Xu, Ruichao Hou, Tongwei Ren.
+   "PGFDet: Native Polar-Domain Geometric Fusion for Underwater RGB-Sonar Object Detection." arXiv (2026).
+  [[paper](https://arxiv.org/abs/2612.26023)] [[code](https://github.com/yxu9910/PGFDet)]
+
 
 ## Visible-Infrared Image Fusion 
 
@@ -1539,6 +1547,10 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
 - **FDIAFusion:** Dan He, Weisheng Li, Guofen Wang, Lijian Yang, Feiyan Li, Yidong Peng, Yucheng Shu.
    "Frequency-Decoupled and Intensity-Aware Infrared and Low-Light Visible Image Fusion via Retinex-Space Contrastive Constraints." INFFUS (2026).
   [[paper](https://www.sciencedirect.com/science/article/pii/S1566253526006986)] [[code](https://github.com/HeDan-11/FDIAFusion)]
+
+- **DTS2:** Ziyang Liu, Hui Li, Chunyang Cheng, Zhongwei Shen, Xiaoqing Luo, Gulimila Kezierbieke, Xiaoning Song, Xiaojun Wu.
+   "DTS2: A Decoupled Two-Stage Semantic Alignment Framework for Nighttime Infrared and Visible Image Fusion." ICME (2026).
+  [[paper](https://arxiv.org/abs/2612.25844)] [[code](https://github.com/Vegetvigbird/DTS2)]
 
 - **PTFuse:** Jianpu Liu, Yang Yang, Yue Lang, Di Miao, Mo Chen.
    "PTFuse: Prompt-Guided Third-Party Modality Exploration for Infrared-Visible Image Fusion." IoTJ (2026).
