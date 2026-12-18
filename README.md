@@ -984,6 +984,10 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
    "MQCODet: Modality Quality-Guided Collaborative Optimization for UAV-Based RGB-T Tiny Pedestrian Detection." arXiv (2026).
   [[paper](https://arxiv.org/abs/2611.28850)] [[code]( )]
 
+- **Phy-Adapter:** Duanni Meng, Xinhui Huang, Maoxun Yuan, Xingxing Wei.
+   "Not All Features Need Fusion: Rethinking Physical Complementarity in RGB-T Object Detection." arXiv (2026).
+  [[paper](https://arxiv.org/abs/2612.28114)] [[code]( )]
+
 - **FlexibleFusion:** Yue Zhao, Hua Yu, Yukun Zhao, Yuzhi Zhang, Maoguo Gong, Xin Mei, Zhuping Hu, Yanchi Li, A. K. Qin.
    "Residual Optimal Transport-Based Experts Collaboration Towards Modality-Aware Infrared-Visible Object Detection." arXiv (2026).
   [[paper](https://arxiv.org/abs/2609.03516)] [[code]( )]
@@ -1399,6 +1403,10 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
 - **IDFusion:** Kaicheng Xu, Peng Liu, Congxuan Zhang, An Wei, Zhen Chen, Ke Lu, Weiming Hu.
    "IDFusion: Illumination-guided dual-branch learning for infrared and visible image fusion." PR (2027).
   [[paper](https://www.sciencedirect.com/science/article/pii/S0031320326023101)] [[code](https://github.com/Kylesesa/IDFusion)]
+
+- **SMG-Fusion:** Yang Shen, Sunyan Hong, Jun He, Jing Yu, Billy Chiu, Haiyang Chi.
+   "SMG-Fusion: A Superpixel-Guided Mixture of Experts Graph Network for infrared and visible image fusion." PR (2027).
+  [[paper](https://www.sciencedirect.com/science/article/pii/S0031320326024088)] [[code](https://github.com/Sheny127/SMGFusion)]
 
 - **DAMFusion:** Junjie Ma, Peng Hu, Yi Li.
    "DAMFusion: An end-to-end degradation-aware multi-modal image fusion framework." NN (2027).
