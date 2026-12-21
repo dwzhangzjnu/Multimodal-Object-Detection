@@ -216,6 +216,10 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
    "SAKI: Semantic-Aware Mask Distillation for Open-Vocabulary Dense Perception." AAAI (2027).
   [[paper](https://arxiv.org/abs/2612.06766)] [[code](https://github.com/Rossssson/SAKI)]
 
+- **DeCo:** Xiaoqiang Lu, Licheng Jiao, Long Sun, Yuting Yang, Xu Liu, Lingling Li, Wenping Ma, Fang Liu.
+   "DeCo: Efficient Decouple-to-Couple Learning for Multi-Task Visual Grounding." ICLR (2027).
+  [[paper](https://arxiv.org/abs/2609.24409)] [[code](https://github.com/xiaoqiang-lu/DeCo)]
+
 - **TCFDistill:** Xiangqi Chen, Linhui Xiao, Liyuan Chen, Dawei Zhang, Chengzhuan Yang, Yanchao Wang, Zhonglong Zheng.
    "Target-Centric Frequency Distillation: Learning Spectrally Aligned Representations for RGB-T Visual Grounding." ICLR (2027).
   [[paper](https://openreview.net/forum?id=k497d9PXFm)] [[code]( )]
@@ -418,10 +422,6 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
 - **TAR:** Sheng Cheng, Wenhao Wu, Bolin Lai, Xiaofeng Gao, Davide Modolo.
    "Task-Aware Reasoning for Unified Multi-Task Visual Grounding." arXiv (2026).
   [[paper](https://arxiv.org/abs/2611.36409)] [[code]( )]
-
-- **DeCo:** Xiaoqiang Lu, Licheng Jiao, Long Sun, Yuting Yang, Xu Liu, Lingling Li, Wenping Ma, Fang Liu.
-   "DeCo: Efficient Decouple-to-Couple Learning for Multi-Task Visual Grounding." arXiv (2026).
-  [[paper](https://arxiv.org/abs/2609.24409)] [[code](https://github.com/xiaoqiang-lu/DeCo)]
 
 - **Hi-Token:** Xiuyuan Zhu, Ke Lu, Kun Dong, Siwen Jiao, Hao Wu, Zijin Du, Shun Mao, Dongming Zhang, Jian Xue.
    "Hi-Token: Hierarchical Coordinate Tokenization for Generative Visual Grounding." arXiv (2026).
@@ -1423,6 +1423,10 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
    "Multi-modality Image Fusion under Adverse Weather: Mask-Guided Feature Restoration and Interaction." ECCV (2026).
   [[paper](https://arxiv.org/abs/2606.26812)] [[code](https://github.com/ixilai/AMG-Fuse)]
 
+- **DRT-VF:** Songcheng Du, Haoyuan Xu, Xingyuan Li, Yang Zou, Jinyuan Liu, Yunpeng Bai, Ying Li.
+   "Degradation-Robust and Temporally Consistent Infraredâ€“Visible Video Fusion via One-Step Diffusion Framework." ECCV (2026).
+  [[paper](https://link.springer.com/chapter/10.1007/978-3-032-37383-0_17)] [[code]( )]
+
 - **DCMIF:** Yafei Zhang, Meng Ma, Huafeng Li, Yu Liu.
    "Missing No More: Dictionary-Guided Cross-Modal Image Fusion under Missing Infrared." CVPR (2026).
   [[paper](https://arxiv.org/abs/2603.08018)] [[code](https://github.com/harukiv/DCMIF)]
@@ -1598,6 +1602,10 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
 - **Win-Win Fusion:** Hao Zhang, Xuhui Zuo, Jiayi Ma.
    "Win-Win Fusion: Multi-Modal Image Fusion with Visual-Semantic Collaboration." arXiv (2026).
   [[paper](https://arxiv.org/abs/2610.12887)] [[code](https://github.com/HaoZhang1018/W2F)]
+
+- **OmniSpec-World:** Xilai Li, Lei Zhu.
+   "World Models for Visual Fusion: Persistent Scene Estimation under Sensor Degradation." arXiv (2026).
+  [[paper](https://arxiv.org/abs/2612.24587)] [[code](https://ixilai.github.io/OmniSpec-World/)]
 
 - **NatureFusion:** Jianfeng Ding, Linfeng Tang, Hao Zhang, Han Xu, Xunpeng Yi, Yibing Zhang, Meiqi Gong, Zhongyuan Wang, Jiayi Ma.
    "NatureFusion: Rethinking Infrared and Visible Image Fusion as Natural Complementary Enhancement." arXiv (2026).
