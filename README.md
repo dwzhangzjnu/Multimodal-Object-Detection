@@ -33,6 +33,10 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
    "XS-VID: A Large-Scale Benchmark for Small Object Detection and Tracking in Videos." TPAMI (2026).
   [[paper](https://arxiv.org/abs/2407.18137)] [[code](https://gjhhust.github.io/XS-VID/)]
 
+- **YOLOv13:** Mengqi Lei, Siqi Li, Yihong Wu, Han Hu, You Zhou, Xinhu Zheng, Guiguang Ding, Shaoyi Du, Zongze Wu, Yue Gao.
+   "YOLOv13: Real-Time Object Detection with Hypergraph-Enhanced Adaptive Visual Perception." TMM (2026).
+  [[paper](https://arxiv.org/abs/2506.17733)] [[code](https://github.com/iMoonLab/yolov13)]
+
 - **C2FXNet:** Tianle Fang, Zhenbing Liu, Chong Yin, Bolun Li, Haoxiang Lu.
    "C2FXNet: Coarse-to-Fine Scene Expert for Unified Object Detection across Adverse Weather." ACM MM (2026).
   [[paper](https://arxiv.org/abs/2609.25693)] [[code](https://github.com/PolarisFTL/C2FXNet)]
@@ -216,6 +220,10 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
    "SAKI: Semantic-Aware Mask Distillation for Open-Vocabulary Dense Perception." AAAI (2027).
   [[paper](https://arxiv.org/abs/2612.06766)] [[code](https://github.com/Rossssson/SAKI)]
 
+- **CER:** Jiaqi Wu, Jianhua Liu, Kangqing Shen, Lixu Wang, Chengxi Hu, Liming Wu, Jing Liu.
+   "CER: Generative Referring Expression Grounding as Compositional Evidence-Guided Ranking." AAAI (2027).
+  [[paper](https://arxiv.org/abs/2612.37216)] [[code]( )]
+
 - **DeCo:** Xiaoqiang Lu, Licheng Jiao, Long Sun, Yuting Yang, Xu Liu, Lingling Li, Wenping Ma, Fang Liu.
    "DeCo: Efficient Decouple-to-Couple Learning for Multi-Task Visual Grounding." ICLR (2027).
   [[paper](https://arxiv.org/abs/2609.24409)] [[code](https://github.com/xiaoqiang-lu/DeCo)]
@@ -286,6 +294,10 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
 - **PostAlign:** Yixuan Wu, Yang Zhang, Jian Wu, Philip Torr, Jindong Gu.
    "PostAlign: Multimodal Grounding as a Corrective Lens for MLLMs." ICLR (2026).
   [[paper](https://proceedings.iclr.cc/paper_files/paper/2026/hash/7f52f6b8f107931127eefe15429ee278-Abstract-Conference.html)]  
+
+- **STVG-R1:** Xiaowen Zhang, Zhi Gao, Licheng Jiao, Lingling Li, Qing Li.
+   "STVG-R1: Incentivizing Instance-Level Reasoning and Grounding in Videos via Reinforcement Learning." ICLR (2026).
+  [[paper](https://arxiv.org/abs/2602.11730)] [[code](https://stvg-r1.github.io/)]
 
 - **GroundingAgent:** Liqin Luo, Guangyao Chen, Xiawu Zheng, Yongxing Dai, Yixiong Zou, Yonghong Tian.
    "Connecting the Dots: Training-Free Visual Grounding via Agentic Reasoning." AAAI(2026).
