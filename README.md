@@ -212,6 +212,10 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
 ### 2027
 
 
+- **RGBX-R1:** Jiahe Wu, Bing Cao, Qilong Wang, Qinghua Hu, Dongdong Li, Pengfei Zhu.
+   "RGBX-R1: Visual Modality Chain-of-Thought Guided Reinforcement Learning for Multimodal Grounding." AAAI (2027).
+  [[paper](https://arxiv.org/abs/2602.00504)] [[code](https://github.com/5Jiahe/RGBX-R1/)]
+
 - **Ground3:** Ruiqing Yu, Jiancheng Pan, Yanxing Liu, Jiuniu Wang, Wenjia Xu.
    "Ground3: Large Multimodal Model for Grounded Detection across Optical, SAR, and Text Modalities." AAAI (2027).
   [[paper](https://arxiv.org/abs/2612.11050)] [[code](https://github.com/IntelliSensing/Ground3)]
@@ -394,10 +398,6 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
 - **GroundAnything:** Qize Yu, Lianrui Fan, Bowen Ping, Xini Ding, Zetian Song, Junbo Niu, Kaixuan Wang, Tianxing Chen, Yue Chen, Minghua He, Yuran Wang, Jie Huang, Haojun Zhang, Min Chen, Hao Li, Wenxuan Song, Ruihai Wu, Xianming Liu, Shilong Liu, Shuchang Zhou, Ping Luo, Shiyu Huang.
    "GroundAnything: Reconciling Parallel Decoding with Precise Visual Grounding at Flash Speed." arXiv (2026).
   [[paper](https://arxiv.org/abs/2609.39600)] [[code](https://groundingpi.github.io/groundanything/)]
-
-- **RGBX-R1:** Jiahe Wu, Bing Cao, Qilong Wang, Qinghua Hu, Dongdong Li, Pengfei Zhu.
-   "RGBX-R1: Visual Modality Chain-of-Thought Guided Reinforcement Learning for Multimodal Grounding." arXiv (2026).
-  [[paper](https://arxiv.org/abs/2602.00504)] [[code]( )]
 
 - **VG-Refiner:** Yuji Wang, Wenlong Liu, Jingxuan Niu, Haoji Zhang, Haonan Jiang, Ao Li, Yansong Tang.
    "VG-Refiner: Towards Tool-Refined Referring Grounded Reasoning via Agentic Reinforcement Learning." arXiv (2026).
@@ -1404,9 +1404,9 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
    "AgentVIF: Event-Aware Multi-Agent Adaptation to Dynamic Degradations in Visibleâ€“Infrared Video Fusion." ICLR (2027).
   [[paper](https://openreview.net/forum?id=L7Wb1kiRMq)] [[code]( )]
 
-- **MambaVF:** .
+- **MambaVF:** Zixiang Zhao, Yukun Cui, Lilun Deng, Haowen Bai, Haotong Qin, Tao Feng, Konrad Schindler.
    "MambaVF: State Space Model for Efficient Video Fusion." ICLR (2027).
-  [[paper](https://openreview.net/forum?id=QXTxI3zaeQ)] [[code]( )]
+  [[paper](https://arxiv.org/abs/2602.06017)] [[code](https://mambavf.github.io)]
 
 - **SMG-Fusion:** Yang Shen, Sunyan Hong, Jun He, Jing Yu, Billy Chiu, Haiyang Chi.
    "SMG-Fusion: A Superpixel-Guided Mixture of Experts Graph Network for infrared and visible image fusion." PR (2027).
@@ -1510,6 +1510,10 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
 - **SpeciFuse:** Xuan Li, Zhaoming Feng, Xiang Yuan, Huabing Zhou, Jiayi Ma.
    "SpeciFuse: Learning Degradation-Type Specificity for Robust Infrared and Visible Image Fusion Under Composite Degradations." IJCAI (2026).
   [[paper](https://ijcai-preprints.s3.us-west-1.amazonaws.com/2026/3553.pdf)] [[code](https://github.com/xbsj-cool/SpeciFuse)]
+
+- **BeyondFusion:** Minchong Chen, Xiaoyun Yuan, Minyu Cao, Jianing Zhang, Jun Zhang, Shuyang Liu, Xiaokang Yang.
+   "BeyondFusion: Self-Aligned Latent Diffusion for Calibration-Free Infrared Super-Resolution and Infrared-Visible Fusion." TPAMI (2026).
+  [[paper](https://arxiv.org/abs/2607.24110)] [[code]( )]
 
 - **GText-IF:** Xunpeng Yi; Han Xu; Yibing Zhang; Hao Zhang; Linfeng Tang; Jiayi Ma.
    "GText-IF: Leveraging Text-Driven Semantics for Degradation-Aware Image Fusion." TPAMI (2026).
