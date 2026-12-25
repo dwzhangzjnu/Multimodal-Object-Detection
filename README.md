@@ -1247,6 +1247,10 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
 
 ### 2027
 
+- **S2-POEM:** Rongsheng Xie, Shiman He, Shun Zhao, Changan Li, Miao Li, Nuo Chen.
+   "S2-POEM: Spiking Sparse Networks with Polarity-Encoded Motion Learning for Event-Based Small Object Detection." ICLR (2027).
+  [[paper](https://arxiv.org/abs/2612.41171)] [[code](https://github.com/Qtds-x/S2-POEM)]
+
 - **PRED:** .
    "PRED: Predicting Latent Image Features for High-Frequency RGB-Event Object Detection." ICLR (2027).
   [[paper](https://openreview.net/forum?id=RVwzfd0hd6)] [[code]( )]
@@ -1395,6 +1399,10 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
 - **SCUN:** Xue Wang, Chengchao Wang, Cong Bi, Runzhuo Ma, Wenhua Qian, Zheng Guan.
    "Saliency-Constrained Feature-domain Unfolding Network for Infrared-Visible Image Fusion." AAAI (2027).
   [[paper](https://arxiv.org/abs/2612.12699)] [[code]( )]
+
+- **HP-UniIF:** Xingxin Xu, Siqi Zhao, Yiming Sun, Xin Li, Xinjie Yao, Pengfei Zhu.
+   "HP-UniIF: Hierarchical Prompt Learning for Unified Image Fusion." AAAI (2027).
+  [[paper](https://arxiv.org/abs/2608.21786)] [[code]( )]
 
 - **CADFusion:** Hongwei Yu, Daoqing Zha, Jiawei Li, Yudong Zhang, Xiaowen Zhang, Yancheng Bai, Lei Sun.
    "Recovering Degradations with Generative Models: A Consistency-Aware Distillation Network for Infrared and Visible Image Fusion." AAAI (2027).
