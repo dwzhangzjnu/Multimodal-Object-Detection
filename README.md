@@ -251,6 +251,10 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
    "RGBT-GroundBench: Visual Grounding Beyond RGB in Complex Real-World Scenarios." ECCV (2026).
   [[paper](https://arxiv.org/abs/2512.24561)] [[code](https://github.com/crazyxiaoxi/RGBT-GroundBench)]
 
+- **RGBT-ZeroShot-Bench:** Yanfeng Liu, Xingyu Chen, Pinhan Fu, Yanlun Peng, Xianda Guo.
+   "Benchmarking Zero-Shot RGB-Thermal Visual Grounding with Multimodal Large Language Models." arXiv (2026).
+  [[paper](https://arxiv.org/abs/2612.45206)] [[code](https://github.com/lyf0801/RGBT-ZeroShot-Bench)]
+
 - **MA-OPD:** Jiawen Xi, Tianyi Zhao, Xue Yang, Maoxun Yuan, Xingxing Wei.
    "General-to-Specific Knowledge Transfer: Modality-Aware On-Policy Distillation for Compact RGB-T Vision-Language Models." arXiv (2026).
   [[paper](https://arxiv.org/abs/2612.26839)] [[code]( )]
@@ -399,6 +403,10 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
    "GroundAnything: Reconciling Parallel Decoding with Precise Visual Grounding at Flash Speed." arXiv (2026).
   [[paper](https://arxiv.org/abs/2609.39600)] [[code](https://groundingpi.github.io/groundanything/)]
 
+- **ReferAnything:** Yi Pan, Tianyi Gao, Chuyi Wang, Zhengda Zhou, Changwei Lin, Zihan He, Daliang Xu, Weijie Zhu, Xin Wei, Zhiyu Lin, Kaicheng Yang, Hongbo Sun, Xuyang Zhou, Ye Yuan, Han Fang, Hao Sun.
+   "ReferAnything: Free-form Visual Grounding with Latent Reasoning and Parallel Decoding." arXiv (2026).
+  [[paper](https://arxiv.org/abs/2612.42564)] [[code](https://github.com/V-Insight-AI/ReferAnything)]
+
 - **VG-Refiner:** Yuji Wang, Wenlong Liu, Jingxuan Niu, Haoji Zhang, Haonan Jiang, Ao Li, Yansong Tang.
    "VG-Refiner: Towards Tool-Refined Referring Grounded Reasoning via Agentic Reinforcement Learning." arXiv (2026).
   [[paper](https://arxiv.org/abs/2512.06373)] [[code](https://github.com/VoyageWang/VG-Refiner)]
@@ -418,6 +426,10 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
 - **Grounding-TTA:** Xianbin Yang, Yifan Xu, Linhui Xiao, Jianhao Huang, Xiaoshan Yang, Changsheng Xu.
    "Grounding-TTA: Test-Time Adaptation for Visual Grounding with Adaptive Bi-Contextual Self-Consistency Learning." arXiv (2026).
   [[paper](https://arxiv.org/abs/2612.20839)] [[code](https://github.com/yangxianbin666/Grounding-TTA)]
+
+- **DualCon-VG:** Jinyang Du, Guoqing Li, Hongkun Dou, Hongjue Li, Yue Deng.
+   "DualCon-VG: Test-Time Reinforcement Learning for Visual Grounding via Dual Consistency." arXiv (2026).
+  [[paper](https://arxiv.org/abs/2612.44342)] [[code](https://github.com/deng-ai-lab/DualCon-VG)]
 
 - **LazyMCoT:** Yifan Wang, Peiming Li, Shiyu Li, Zhiyuan Hu, Xiaochen Yang, Wenming Yang, Yang Tang, Zheng Wei.
    "Focus When Necessary: Adaptive Routing and Collaborative Grounding for Training-Free Visual Grounding." arXiv (2026).
@@ -446,6 +458,10 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
 - **GrabVG:** Chaowei Wang, Yan Di, Jingjun Sun, Baozhe Liu, Jiaxu Tian, Yuheng Li, Guangqian Guo, Shan Gao.
    "GrabVG: Graph-Attentive Binding for Visual Grounding in UAV Imagery." arXiv (2026).
   [[paper](https://arxiv.org/abs/2608.18996)] [[code]( )]
+
+- **AeroGround:** Yuxiang Zhong, Yushan Liu, Quanzhi Kong, Qirui Huang, Jun Wei, Hui Huang.
+   "AeroGround: Language Grounding in Large-Scale Aerial Gaussian Scenes." arXiv (2026).
+  [[paper](https://arxiv.org/abs/2612.42302)] [[code]( )]
 
 - **StableVG:** Yu Wan, Zaiyan Zhang, Jie Li, Liupeng Lin, Shaowei Shi, Yi Xiao, Rui Yu, Yao Zhang, Qiangqiang Yuan.
    "StableVG: Maintaining Language-Target Correspondence for Robust Remote Sensing Visual Grounding." arXiv (2026).
@@ -632,6 +648,10 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
 - **LSP:** Yuanhang Yao, Ping Qian, Zhu Liu, Long Ma, Weimin Wang.
    "Learning with Semantic Priors: Stabilizing Point-Supervised Infrared Small Target Detection via Hierarchical Knowledge Distillation." IJCAI (2026).
   [[paper](https://ijcai-preprints.s3.us-west-1.amazonaws.com/2026/7214.pdf)] [[code](https://github.com/yuanhang-yao/semantic-prior)]
+
+- **SepTracker:** Fei Feng, Xiangbo Shu, Binqian Xu, Boyang Li, Weidong Sheng, Kehua Guo, Yimian Dai.
+   "Infrared Small Target Tracking under Arbitrary One-to-Many Separation." TGRS (2026).
+  [[paper](https://arxiv.org/abs/2612.42811)] [[code](https://github.com/feifeng3989/SepTracker)]
 
 - **PI-SAM:** Yuan Li, Jing Wu, Chengnian Long.
    "PI-SAM: Physics-Informed Segment Anything for Infrared Small Target Detection." TGRS (2026).
@@ -1396,13 +1416,17 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
    "Counterfactual Complementarity Gating for Infrared and Visible Image Fusion." AAAI (2027).
   [[paper](https://arxiv.org/abs/2612.12683)] [[code](https://github.com/wang-x-1997/CoGate)]
 
+- **HP-UniIF:** Xingxin Xu, Siqi Zhao, Yiming Sun, Xin Li, Xinjie Yao, Pengfei Zhu.
+   "HP-UniIF: Hierarchical Prompt Learning for Unified Image Fusion." AAAI (2027).
+  [[paper](https://arxiv.org/abs/2608.21786)] [[code]( )]
+
 - **SCUN:** Xue Wang, Chengchao Wang, Cong Bi, Runzhuo Ma, Wenhua Qian, Zheng Guan.
    "Saliency-Constrained Feature-domain Unfolding Network for Infrared-Visible Image Fusion." AAAI (2027).
   [[paper](https://arxiv.org/abs/2612.12699)] [[code]( )]
 
-- **HP-UniIF:** Xingxin Xu, Siqi Zhao, Yiming Sun, Xin Li, Xinjie Yao, Pengfei Zhu.
-   "HP-UniIF: Hierarchical Prompt Learning for Unified Image Fusion." AAAI (2027).
-  [[paper](https://arxiv.org/abs/2608.21786)] [[code]( )]
+- **DARD:** Zifan Ye, Yiming Sun, Jianyu Miao.
+   "From Aggregation to Evolution: Difference-Aware Reaction-Diffusion for Infrared and Visible Image Fusion." AAAI (2027).
+  [[paper](https://arxiv.org/abs/2612.41874)] [[code]( )]
 
 - **CADFusion:** Hongwei Yu, Daoqing Zha, Jiawei Li, Yudong Zhang, Xiaowen Zhang, Yancheng Bai, Lei Sun.
    "Recovering Degradations with Generative Models: A Consistency-Aware Distillation Network for Infrared and Visible Image Fusion." AAAI (2027).
