@@ -673,6 +673,10 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
    "Understand Before Detect: Vision--Language Learning for Omni-Domain Infrared Small Target Detection." arXiv (2026).
   [[paper](https://arxiv.org/abs/2608.07015)] [[code](https://github.com/shushengyuan/OmniIRSTD-VL)]
 
+- **AEC:** Wen Guo, Fulong Cai, Wuzhou Quan, Mingqiang Wei.
+   "Seeing the Unseen: Harnessing the Contextual Potential of SAM3 for Infrared Small Target Detection via Attribute Evidence." arXiv (2026).
+  [[paper](https://arxiv.org/abs/2612.46534)] [[code]( )]
+
 - **VBE-UNet:** Jiayi Zuo, Songwei Pei, Shuhuai Wang, Yifei Wu, Shangguang Wang.
    "Verifying Before Enhancing: Target Evidence Chain Verification for Infrared Small Target Detection." arXiv (2026).
   [[paper](https://arxiv.org/abs/2611.25724)] [[code]( )]
@@ -1288,7 +1292,11 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
 
 - **PACT:** Wen Guo, Fulong Cai, Wuzhou Quan.
    "Following the Flow: Advection-Consistent Modeling for Event-based Small Object Detection." ECCV (2026).
-  [[paper](https://eccv.ecva.net/virtual/2026/poster/5799)] [[code]( )]
+  [[paper](https://eccv.ecva.net/virtual/2026/poster/5799)] [[code](https://github.com/fulongcai/PACT)]
+
+- **PACT:** Wen Guo, Fulong Cai, Wuzhou Quan, Junyu Gao, Tianzhu Zhang, Changsheng Xu.
+   "Advection-Consistent Spatiotemporal Modeling for Event-Based Small Object Detection." arXiv (2026).
+  [[paper](https://arxiv.org/abs/2612.46183)] [[code](https://github.com/fulongcai/PACT)]
 
 - **AeroFuse:** Dongyang Ma, Zhengyu Ma, Jianing Li, Chenlin Zhou, Yiqian Chang, Yonghong Tian.
    "AeroFuse: Joint Spatial-Scale and Frequency-Domain RGB-Event Fusion for Aerial Detection." ACM MM (2026).
@@ -1682,6 +1690,10 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
 - **CIS-Fuse:** Rui Zhao, Zhuoyuan Li, Wenrui Li, Yanchen Dong, Yajing Zheng, Giuseppe Valenzise, Weisi Lin.
    "Current Injection Spiking Neural Network for Infrared and Visible Image Fusion." arXiv (2026).
   [[paper](https://arxiv.org/abs/2607.19879)] [[code]( )]
+
+- **RTEF-Net:** Linfan Yang, Yingkai Zhang, Ying Fu.
+   "RTEF-Net: Recurrent Texture-Exposure Fusion for Low-Light Visible-Infrared Images." arXiv (2026).
+  [[paper](https://arxiv.org/abs/2612.46113)] [[code]( )]
 
 - **Diff-RF:** Xunpeng Yi, Zaixi Du, Qinglong Yan, Yibing Zhang, Han Xu, Jiayi Ma.
    "Diff-RF: Mutually Reinforced Image Registration and Fusion via Degradation-Aware Learning." arXiv (2026).
