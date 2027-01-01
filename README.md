@@ -1338,6 +1338,10 @@ If you have any suggestions, please feel free to contact me. Keep updating....ðŸ
    "PointEvent: Rethinking Event-based Tiny Object Detection via Serialized Motion Evidence Accumulation." arXiv (2026).
   [[paper](https://arxiv.org/abs/2609.20066)] [[code](https://github.com/wzz-z/PointEvent)]
 
+- **DualRepNet:** Jaekyeong Choi, Sunghwan Yoo, Yong Ju Jung.
+   "DualRepNet: Exploiting Complementary Evidence for Event-Based Tiny Object Detection." arXiv (2026).
+  [[paper](https://arxiv.org/abs/2612.50796)] [[code]( )]
+
 - **LeDet:** Feiyu Ji, Tianxiang Huang, Xiaojun Wei, Lei Han, Mengqi Ji, Xiaokang Yang, Xiaoyun Yuan.
    "LeDet: Low-Latency Event-Wise Detection of Small Objects." arXiv (2026).
   [[paper](https://arxiv.org/abs/2612.12418)] [[code]( )]
